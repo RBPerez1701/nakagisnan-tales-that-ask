@@ -9,470 +9,765 @@
 .mast{position:relative;display:block}.mast>img:first-child{display:block;width:100%;aspect-ratio:2.86;object-fit:cover}.logo{position:absolute;bottom:-32px;left:5%;width:80px;border:3px solid #fff3c9;border-radius:50%;box-shadow:0 4px 15px #0004}.edu .choice .inside{padding-top:46px}.edu .choice:first-child{background:linear-gradient(135deg,#204630,#102c21)}.edu .choice:nth-child(2){background:linear-gradient(135deg,#142f56,#071228)}.ld .mast{margin:22px auto 46px}.ld .mast img:first-child{border-radius:18px;aspect-ratio:auto}.ld .mast .logo{left:3%}.card{padding:0;overflow:hidden;border-top:0;box-shadow:0 5px 18px #2919040b}.card>*:not(.cover){margin-inline:14px}.card .tag{margin-top:14px}.card .btm{padding-bottom:16px}.cover{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#102e27}.edu .cover{aspect-ratio:9/16}.panel>.cover{border-radius:12px;margin:0 auto 18px}.edu .panel>.cover{max-width:225px}.cover.print{display:grid;align-content:center;text-align:center;padding:10%;color:#ffdf9c;background:radial-gradient(ellipse at top,#ffffff21,transparent 70%),var(--ink);outline:1px solid #ffde895e;outline-offset:-9px;font:bold clamp(17px,2.1vw,26px)/1.15 Georgia,serif}.print small{font:600 12px system-ui;letter-spacing:.12em;margin-top:12px}.picks{margin-top:36px}.picks .grid{grid-template-columns:repeat(4,minmax(0,1fr))}.edu .grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:960px;margin-inline:auto}.edu .picks .grid{max-width:none}.card h3{font-size:clamp(18px,2vw,24px)}
 @media(max-width:760px){.edu .grid,.picks .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.logo{width:62px;bottom:-23px}.edu .choice .inside{padding-top:32px}.ld .mast{margin-bottom:32px}.card>*:not(.cover){margin-inline:10px}.card h3{font-size:17px}.card .tag{font-size:10px}.card .btm{font-size:12px}.ld .picks .grid{grid-template-columns:1fr}}
 body.viewer header{display:none}.watch{max-width:880px;margin:auto}.watchnav{position:sticky;top:0;display:flex;gap:10px;padding:10px 0;z-index:5;background:inherit}.viewer main{background:inherit}.watchnav a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;min-width:105px;font-weight:750;text-decoration:none;background:var(--main);border-radius:12px;color:white;padding:10px 16px;gap:8px}.watchnav a+a{background:white;color:var(--main);border:2px solid}.watchnav svg{width:20px;height:20px;fill:currentColor}.stage{background:radial-gradient(ellipse at center,#324553,#091722);border-radius:16px;overflow:hidden}.stage .screen{max-width:100%;margin:auto;border-radius:0}.ld .stage .screen{width:min(100%,106vh)}.stage .cover{position:absolute;inset:0;height:100%}.stage button{position:absolute;bottom:7%;border:2px solid white;box-shadow:0 2px 14px #0006}.watch .lead{margin:16px 0}.watch h1{font-size:clamp(26px,3.3vw,39px)}.watch .panel{margin:16px 0}.watch .notice{margin:10px 0}.watch .line{margin:15px 0}.watch .line a{font-weight:700}.watch p{max-width:100%}.stage .print{font-size:clamp(18px,3vw,34px)}@media print{.watchnav,.stage{display:none}}
+body.edu{--main:#215036;--deep:#122f24;--soft:#e8efe6;background:#fcf9f1;color:#222f28}
+body.edu.tales{--main:#244879;--deep:#0c1e3d;--soft:#ebf1fa;background:#f7f8fc;color:#182740}
+.edu header>a:first-child{color:#20382c}.choice,.card{box-shadow:0 5px 18px #1028200e}.card:hover,.choice:hover{box-shadow:0 10px 25px #1028201c}
+.choice .mast>img:first-child{aspect-ratio:2.85;object-position:center}.card{position:relative}.card .tag{letter-spacing:.035em}
+.card h3{line-height:1.18}.card .btm{color:#535b54}.card .cover.print{background:radial-gradient(ellipse at 100% 8%,#f3c16828,transparent 64%),linear-gradient(40deg,#0003,transparent),var(--ink);outline-offset:-10px}
+.card .state9{display:inline-flex;align-items:center;align-self:flex-start;border-radius:20px;padding:4px 10px;font:700 12px/1.4 system-ui;letter-spacing:.02em;background:#ece9e1;color:#544830;margin-top:13px;margin-bottom:4px}.card .state9.ready{color:var(--main);background:var(--soft)}.card .state9+.tag{margin-top:6px}
+.edu .choice:first-child{background:linear-gradient(135deg,#215037,#0b2d20)}.eyebrow{letter-spacing:.095em}
+.tools .switch9{display:flex;align-items:center;gap:9px;padding:10px 12px;background:var(--soft);border-radius:12px;color:var(--deep);font-weight:600;font-size:15px;cursor:pointer}
+.tools input[type=checkbox]{flex:none;width:19px;height:19px;min-width:0;min-height:0;margin:0;accent-color:var(--main)}
+.watchnav{width:min(100%,820px);margin:auto;background:inherit;justify-content:space-between;gap:8px}.watchnav a{min-width:106px;min-height:44px}
+.watch{max-width:820px;padding-bottom:12px}.watch .stage,.still{background:radial-gradient(ellipse at 20% -10%,#ffffff20,transparent 60%),var(--deep);border:1px solid #a27d3a80;box-shadow:0 6px 18px #172c2715,inset 0 0 0 4px var(--deep),inset 0 0 0 5px #dfb66c94;padding:9px;border-radius:21px;margin:3px auto 18px}
+.watch .stage .screen{border-radius:12px;box-shadow:0 0 0 1px #e4c99042;background:#101914}.edu .watch .stage .screen{width:min(100%,37vh,37svh);aspect-ratio:9/16}
+.edu .stage{max-width:100%;background:radial-gradient(ellipse at 0 0,#ecc46824,transparent 54%),radial-gradient(ellipse at 100% 100%,#95bea025,transparent 50%),var(--deep)}
+.still .cover{border-radius:13px;max-height:42vh;margin:auto}.edu .still{max-width:245px}.still .cover.print{padding:14%}
+.watch h1{margin:4px 0 24px;line-height:1.13;color:var(--deep)}.watch h2{font-size:clamp(22px,3vw,29px);margin:0 0 12px;color:var(--main)}
+.byline,.step9,.access9,.feedback9>div{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.byline{justify-content:space-between;flex-wrap:nowrap}.byline .eyebrow{font-size:12px;line-height:1.5}.byline small{background:var(--soft);padding:5px 10px;border-radius:16px;white-space:nowrap;font-weight:600;font-size:12px}
+#retryPlayer{display:grid;place-items:center;border:0;flex:none;border-radius:50%;width:44px;height:44px;min-height:44px;background:transparent;padding:0;color:var(--main)}#retryPlayer:hover{background:var(--soft)}
+.intro9 p,.reflection li{font-size:clamp(17px,1.7vw,19px);line-height:1.65}.reflection{border-radius:16px;padding:clamp(18px,3.5vw,30px);background:var(--soft);border-left:4px solid var(--main);margin:26px 0}.reflection ol,.refs9 ol{padding-left:22px;margin:0}.reflection li,.refs9 li{padding-left:6px}.reflection li::marker,.refs9 li::marker{color:var(--main);font-weight:bold}.reflection li+li,.refs9 li+li{margin-top:12px}
+.refs9{margin:24px 0;font:15px/1.6 system-ui;color:#434d4c}.refs9 a{font-weight:600;text-underline-offset:3px}.step9{border-top:1px solid #90826445;padding:22px 0;justify-content:space-between}.next9{display:flex;flex:1;justify-content:space-between;gap:20px;align-items:center;text-decoration:none;background:var(--deep);color:#fffaf0;border-radius:16px;padding:18px 22px;font:700 21px/1.22 Georgia}.next9 small{display:block;text-transform:uppercase;font:700 12px/1.5 system-ui;color:#ffdf95;letter-spacing:.1em;margin-bottom:5px}.prev9{font-weight:600;padding:12px}.access9{font-size:14px;color:#495951;border-block:1px solid #9887643b;padding:17px 0;gap:6px 14px}.access9 b{color:var(--main)}.feedback9{padding:24px 0}.feedback9 h2{font-size:22px}.feedback9 p{font-size:15px}.feedback9 .btn{font-size:15px}.feedback9 .btn+.btn{background:transparent;color:var(--main);border:1px solid currentColor}
+footer{font-size:13px}.link9{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.link9 a{font-weight:600}
+:focus-visible{outline:3px solid #c07e1b;outline-offset:3px}
+@media(max-width:650px){.watchnav{padding:8px 0}.watchnav a{padding:8px 14px;min-width:100px;font-size:15px}.edu .stage{width:fit-content;max-width:100%}.edu .watch .stage .screen{width:min(calc(92vw - 20px),37svh)}.watch .stage{margin-bottom:9px}.step9{gap:6px;display:grid}.next9{grid-row:1;width:100%;font-size:19px}.prev9{padding-left:0}.reflection{margin:21px 0}.byline .eyebrow{font-size:11px}.byline small{white-space:normal;text-align:center}.feedback9>div{gap:8px}.feedback9 .btn{flex:1 1 175px;text-align:center}.tools .switch9{min-height:44px}.tools .switch9 input{flex-basis:19px}.card .state9{font-size:11px;padding:4px 8px}.refs9{font-size:14px}.edu .card h3{font-size:18px}.watch .stage .screen iframe{display:block}}
+@media print{.step9,.feedback9,.access9,footer,#retryPlayer{display:none}.watch h1{font-size:22pt}.watch h2{font-size:15pt}.watch p,.watch li{font-size:11pt}.refs9 a:after{content:" (" attr(href) ")";font-size:9pt}.reflection{break-inside:avoid}}
+
 </style></head>
 <body class="edu"><header><a href="#home">Nakagisnan &amp; Tales That Ask</a><nav><a href="#home">Simula</a><a href="#all">Lahat</a><a href="#help">Gabay</a></nav></header>
-<main id="app" tabindex="-1"></main><footer><span>Application Project in Education</span></footer>
+<main id="app" tabindex="-1"></main><footer><span>Application Project in Education</span><span class="link9"><a href="#help">Gabay at privacy</a><a href="#analysis">Para sa guro</a></span></footer>
 <script src="settings.js"></script>
 <script>
 const items=[
  {
   "id": "N01",
-  "d": "Pagkatapos ng lamay, may mga pamilyang dumaraan muna sa ibang lugar bago umuwi. Suriin ang paniniwala at pakikisamang kaakibat ng pagpag.",
+  "d": "“Daan muna tayo saglit.” Sa ilang pamilya, nakaugalian nang huminto muna sa ibang lugar pagkagaling sa lamay (Cheung, 2017; Reyes, 2025; Ronda, 2023, p. 82). Saan kayo karaniwang dumaraan?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Paniniwala at tradisyon",
   "t": "Pagpag",
-  "q": "Bakit may dumaraan muna sa ibang lugar pagkatapos ng lamay kahit hindi sila naniniwala sa pamahiin?"
+  "q": "Bakit kaya may dumaraan muna sa ibang lugar pagkatapos ng lamay kahit hindi sila naniniwala sa pagpag?",
+  "q2": "Bakit kaya magkaiba ang nakagawian ng dalawang pamilya?",
+  "refs": [
+   "Cheung, S. (2017, April 30). Pagpag. USC Digital Folklore Archives. https://folklore.usc.edu/pagpag/",
+   "Reyes, K. S. (2025, May 8). Pagpag – Filipino funeral custom. USC Digital Folklore Archives. https://folklore.usc.edu/pagpag-filipino-funeral-custom/",
+   "Ronda, R. A. G. (2023). Kapahingaloan: A Bicolano indigenous way of philosophizing towards death. TALISIK: An Undergraduate Journal of Philosophy, 10(1), 77–95. https://talisik.kritike.org/files/2023-RONDA.pdf"
+  ]
  },
  {
   "id": "N02",
-  "d": "Siyasatin kung bakit maraming Pilipino ang may apelyidong Espanyol at kung ano ang maikukuwento nito tungkol sa ating kasaysayan.",
+  "d": "Magkapareho kayo ng apelyido. Magkamag-anak na ba agad? Naimpluwensiyahan ng kautusan ni Clavería noong 1849 ang pagpili ng apelyido ng maraming pamilya (Morrow, 2010; Santiago, 1990). Ano ang kuwento ng apelyido ninyo?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Kasaysayan",
   "t": "Apelyidong Espanyol",
-  "q": "Ano ang maaari at hindi maaaring malaman tungkol sa pinagmulan ng isang pamilya mula sa apelyido nito?"
+  "q": "Magkamag-anak kaya agad ang magkapareho ng apelyido?",
+  "q2": "Ano ang hindi natin malalaman sa apelyido lang?",
+  "refs": [
+   "Morrow, P. (2010, July 1). Clavería’s catalogue. Pilipino Express. https://www.pilipino-express.com/history-a-culture/in-other-words/895-claverias-catalogue.html",
+   "Santiago, L. P. R. (1990). The art of ancestor hunting in the Philippines. New Day Publishers. https://nhcp-nmp-stg.beesites.net/nhcpmp/wp-content/uploads/2023/03/THE-ART-OF-ANCESTOR-HUNTING-IN-THE-PHILIPPINES-LUCIANO-P.R.-SANTIAGO.pdf"
+  ]
  },
  {
   "id": "N03",
-  "d": "Kapag may tumulong sa iyo, kailangan mo bang suklian ang lahat ng hiling niya? Tuklasin ang hangganan ng pasasalamat at obligasyon.",
+  "d": "Sa kuwento ni Ana, kailangan ng tiyahin niya ng puhunan. Pero nakalaan sa pagpapaospital ng anak ni Ana ang ipon niya. Kung malaya tayong gumanti ng kabutihan (de la Peña, 2024, p. 71), paano mo ipaliliwanag na may utang na loob ka pa rin kahit tumanggi ka?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Ugnayan at pananagutan",
   "t": "Utang na Loob",
-  "q": "Kailan nagiging mabigat na obligasyon ang kusang pasasalamat?"
+  "q": "Kailan nagiging mabigat ang utang na loob?",
+  "q2": "Puwede bang tumanggi at manatiling mapagpasalamat?",
+  "refs": [
+   "de la Peña, M. A. (2024). A dialogue on gratefulness: A study on the Filipino account of utang na loób in conversation with Aquinas’ notion of gratitude. Philippiniana Sacra, 59(178), 67–82. https://doi.org/10.55997/1005pslix178a4",
+   "Rungduin, T., Rungduin, D. C., Aninacion, J. G., Catindig, R. B., Jr., & Gallogo, L. S. (2016). The Filipino character strength of utang na loob: Exploring contextual associations with gratitude. International Journal of Research Studies in Psychology, 5(1), 13–23. https://doi.org/10.5861/ijrsp.2015.1322"
+  ]
  },
  {
   "id": "N04",
-  "d": "Sa pagdaan sa tahimik na lugar, may bumubulong ng “Tabi-tabi po.” Pakinggan ang paggalang at pag-iingat na ipinahahayag nito.",
+  "d": "Sa isang salaysay, ang pagsasabi ng “tabi-tabi po” ay tanda ng paggalang sa nuno sa punso (Ycasas, 2023). Ano ang paliwanag sa iyo ng matatanda?\n\nPara sa pananaw na Katoliko tungkol sa paghingi ng pahintulot dahil sa takot, tingnan ang sagot sa tanong 53 (Cabading & Syquia, 2021, pp. 27–28).",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Wika at kilos",
   "t": "Tabi-tabi Po",
-  "q": "Ano ang ipinahihiwatig ng paghingi ng pahintulot kahit walang taong nakikita?"
+  "q": "Bakit tayo nagsasabi ng “Tabi-tabi po” kahit walang nakikita?",
+  "q2": "Paggalang ba ito, pag-iingat, o pareho?",
+  "refs": [
+   "Cabading, W. F., & Syquia, J. F. C. (2021, September 23). Frequently asked questions regarding the Catholic ministry of spiritual liberation and exorcism. Archdiocese of Manila Office of Exorcism. https://www.amoe.ph/images/document/17203726/faqs-evJf8vg5dyWmP0IPSAuWgA.pdf",
+   "Lacson, F. R., Jr. (2026). “Tabi-tabi po!”: An exploration of non-mainstream art materials as medium in creating lenticular art on Philippine lower mythology and cultural values. DLSU Arts Congress Conference Proceedings, 9(1), Article 3. https://doi.org/10.59588/2012-0311.1002",
+   "Ycasas, I. (2023, April 2). Tabi tabi po. USC Digital Folklore Archives. https://folklore.usc.edu/tabi-tabi-po/"
+  ]
  },
  {
   "id": "N05",
-  "d": "May petsang nilaktawan sa kalendaryo ng Pilipinas. Alamin kung paanong ang pagsukat ng oras ay nauugnay sa lokasyon at kasaysayan.",
+  "d": "Disyembre 30 ka natulog. Pagkagising mo, Enero 1 na! Ganiyan ang nangyari sa Pilipinas nang laktawan ang Disyembre 31, 1844 (Luque Talaván, 1997; Santiago, 1990). Kung kaarawan mo ang Disyembre 31, kailan ka kaya magdiriwang?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Kasaysayan",
   "t": "Ang Araw na Nawala",
-  "q": "Kapag nagbago ang petsa sa kalendaryo, may nawala rin bang oras sa buhay ng mga tao?"
+  "q": "Kapag may nilaktawang petsa, may oras din bang nawala?",
+  "q2": "Paano kaya ipaliliwanag ng mga tao noon ang pagbabagong ito?",
+  "refs": [
+   "Luque Talaván, M. (1997). Narciso Clavería y Zaldúa: Gobernador y capitán general de las Islas Filipinas (1844–1849). Revista Complutense de Historia de América, 23, 209–246. https://revistas.ucm.es/index.php/RCHA/es/article/view/RCHA9797110209A",
+   "Santiago, L. P. R. (1990). The art of ancestor hunting in the Philippines. New Day Publishers. https://nhcp-nmp-stg.beesites.net/nhcpmp/wp-content/uploads/2023/03/THE-ART-OF-ANCESTOR-HUNTING-IN-THE-PHILIPPINES-LUCIANO-P.R.-SANTIAGO.pdf"
+  ]
  },
  {
   "id": "N06",
-  "d": "Ang tamis ng spaghetti sa handaan ay bakas ng pag-angkop ng isang putahe sa panlasang Pilipino.",
+  "d": "Sa isang bersiyon ng Filipino spaghetti, may banana ketchup at asukal ang sarsa (Rampe, 2023). Sa bahay ninyo, ano ang sikreto ng tamis ng spaghetti?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Pagkain at kultura",
   "t": "Matamis na Spaghetti",
-  "q": "Paano nagiging bahagi ng sariling kultura ang pagkaing nagmula sa ibang bansa?"
+  "q": "Ano ang nagpapa-Pilipino sa matamis na spaghetti?",
+  "q2": "Anong alaala ang bumabalik sa iyo kapag naaamoy mo ito?",
+  "refs": [
+   "Estrella, S. (n.d.). Filipino spaghetti: The history of that sweet red sauce. Pepper.ph. https://www.pepper.ph/posts/pinoy-filipino-spaghetti-history",
+   "Rampe, A. (2023, November 21). Filipino spaghetti. Bon Appétit. https://www.bonappetit.com/recipe/filipino-spaghetti",
+   "Springate, M. E. (2023, November 16). Maria Ylagan Orosa. National Park Service. https://www.nps.gov/articles/000/maria-ylagan-orosa.htm"
+  ]
  },
  {
   "id": "N07",
-  "d": "Kilalanin ang manananggal sa kuwentong-bayan at ang mga pangambang naipapasa sa pagkukuwento.",
+  "d": "Sa salaysay na inilathala nina Blair at Robertson (1903), ang “magtatangal” ay lumilitaw sa gabi na walang ulo at lamang-loob. Sa isa pang bersiyon, ang itaas na bahagi ng katawan ang lumilipad (Munoz, 2015). Alin ang narinig mo noong bata ka?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Kuwentong-bayan",
   "t": "Manananggal",
-  "q": "Ano ang maaaring sabihin ng kuwento ng manananggal tungkol sa kinatatakutan ng isang pamayanan?"
+  "q": "Bakit kaya nakakatakot ang kuwento ng manananggal?",
+  "q2": "Anong babala ang maaaring nakatago sa kuwento?",
+  "refs": [
+   "Blair, E. H., & Robertson, J. A. (Eds.). (1903). The Philippine Islands, 1493–1898 (Vol. 7, 1588–1591). The Arthur H. Clark Company. https://www.gutenberg.org/cache/epub/13701/pg13701-images.html",
+   "Medina, I. R. (1983). Ang kasaysayang panlipunan ng Pilipinas: Isang rekonstruksiyon mula sa mga diksyunario’t bokabularyong Tagalog 1600–1914. Asian Studies, 21, 20–40. https://asj.upd.edu.ph/mediabox/archive/Vol21%2CApr-Aug-Dec1983.pdf#page=24",
+   "Munoz, M. (2015, May 9). Manananggal. USC Digital Folklore Archives. https://folklore.usc.edu/manananggal/"
+  ]
  },
  {
   "id": "N08",
-  "d": "Iba-iba ang paraan ng pagpapakita ng galang sa mga wika ng Pilipinas. Magsimula sa dalawang salitang madalas marinig sa tahanan.",
+  "d": "“Oo.” “Ano ’yon?” “Opo!” Minsan, isang tingin lang ni Nanay, alam mo na ang kulang. Sa Bongabong, Oriental Mindoro, ginagamit din ang “ho” at “oho” bilang paggalang (Villanueva, 2016). Ano ang nakasanayan sa inyo?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Wika at kilos",
   "t": "Po at Opo",
-  "q": "Paano maipapakita ang paggalang sa dalawang pamayanang magkaiba ang paraan ng pagsasalita?"
+  "q": "Kailan mo madalas marinig ang “po” at “opo”?",
+  "q2": "Paano pa natin naipakikita ang paggalang?",
+  "refs": [
+   "Kess, J. F. (1981). On the origins of Philippine particle/pronominal sociolinguistic use. Working Papers of the Linguistics Circle, 1(2), 251–265. https://citeseerx.ist.psu.edu/document?doi=f4f5438927ed2158a83b0e0a997ec09668a660c1&repid=rep1&type=pdf",
+   "Villanueva, V. M. (2016). Preliminaryong pagsusuri sa varayti ng Tagalog-Mindoro sa komunidad pangwika ng Bongabong. HASAAN, 3, 113–136. https://hasaan.ust.edu.ph/wp-content/uploads/2019/04/HASAAN-Journal-Tomo-III-2016-127-150.pdf"
+  ]
  },
  {
   "id": "N09",
-  "d": "Balikan ang pag-uusap nina Elias at Salome at ang personal na kapalit ng mga pasya ni Elias.",
+  "d": "Bago lumisan si Salome, hiniling niya kay Elias na tumira sa kubong iiwan niya. Sa ganoong paraan, para pa rin silang magkasama (Paredes, 1950, p. 22). Paano nabago ng tagpong ito ang tingin mo kay Elias?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Panitikan",
   "t": "Elias at Salome",
-  "q": "Ano ang nagbabago sa pagkaunawa mo kay Elias kapag narinig mo rin ang tinig ni Salome?"
+  "q": "Nagbago ba ang tingin mo kay Elias nang marinig mo si Salome?",
+  "q2": "Ano kaya ang nais sabihin ni Salome kay Elias?",
+  "refs": [
+   "Paredes, A. F. (1950, March). Elias and Salome. The Manila Guardian, 14, 17, 22. https://repository.mainlib.upd.edu.ph/omekas/s/rare-periodicals/media/62641",
+   "Rizal, J. (n.d.). Kabanata X: Elias at Salome (L. Sanchez-Castañeda, Trans.). Si Rizal at Si Nene. https://rizalatsinene.wordpress.com/kabanata-x-elias-at-salome/"
+  ]
  },
  {
   "id": "N10",
-  "d": "Para sa ilang pamilya, may natatanging kahulugan ang pagdating ng paru-paro pagkamatay ng mahal sa buhay.",
+  "d": "May lumang paniniwalang ang pagpasok ng paru-paro sa bahay ay palatandaang may pumanaw na kamag-anak (de los Reyes y Florentino, 1889, p. 61). Sa inyo ba, ang kuwento ay may mahal sa buhay na dumadalaw?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Paniniwala at tradisyon",
   "t": "Bakit Sinasabing Dalaw ng Yumao ang Paru-paro?",
-  "q": "Paano mo igagalang ang kahulugan ng paru-paro para sa isang nagluluksa kahit iba ang iyong paniniwala?"
+  "q": "Bakit kaya nakaaaliw sa iba ang pagdating ng paru-paro?",
+  "q2": "Paano mo maipadarama sa isang nagluluksa na nariyan ka?",
+  "refs": [
+   "de los Reyes y Florentino, I. (1889). El folk-lore filipino. Tipo-Litografía de Chofré y Cía. https://upload.wikimedia.org/wikipedia/commons/8/81/El_folk-lore_Filipino_%28microform%29_%28IA_aqq0261.0001.001.umich.edu%29.pdf#page=64",
+   "Hewson, H., Galbraith, N., Jones, C., & Heath, G. (2024). The impact of continuing bonds following bereavement: A systematic review. Death Studies, 48(10), 1001–1014. https://doi.org/10.1080/07481187.2023.2223593"
+  ]
  },
  {
   "id": "N11",
-  "d": "Sa siyam na araw ng Simbang Gabi, nagtatagpo ang pananampalataya, panata at tradisyon ng pamilya.",
+  "d": "Siyam na misa ang Simbang Gabi bilang paghahanda sa Pasko (Partlow, 2020; Villarroel, 1999). Baka limot mo na ang hiling mo noon, pero dinig mo pa rin ang boses na nagsasabing “Gising na, anak.” Sino ang gusto mong makasabay muli sa pagsisimba?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Pananampalataya",
   "t": "Bakit Natin Kinukumpleto ang Simbang Gabi?",
-  "q": "Ano ang kaibhan ng panata at nakasanayang gawain para sa isang pamilya?"
+  "q": "Ano kaya ang kahulugan ng pagkumpleto ng Simbang Gabi sa isang pamilya?",
+  "q2": "Pare-pareho kaya ang dahilan ng lahat ng nagsisimba?",
+  "refs": [
+   "Partlow, M. J. (2020, December 15). ‘Simbang Gabi’ brings hope amid a pandemic. Philippine News Agency. https://www.pna.gov.ph/articles/1124803",
+   "Villarroel, F. (1999). The Aguinaldo masses: Origins, setbacks and survival. Philippiniana Sacra, 34(102), 487–509. https://doi.org/10.55997/ps3004xxxiv102a4"
+  ]
  },
  {
   "id": "N12",
-  "d": "Bakit kaya bilog ang hinahanap sa bilihan ng prutas tuwing Disyembre? Tuklasin ang mga sagisag ng kasaganaan sa hapag.",
+  "d": "“Labing-isa pa lang! Puwede na ba ang saging?” Sa ilang pamilya, labindalawang uri ng prutas ang inihahanda. Sa iba, may dagdag pang isa (DA Press Office, 2020; Jakaria-Patulada, n.d.). Sa inyo, anong prutas ang huling hinahanap sa palengke?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Paniniwala at tradisyon",
   "t": "Bakit Kailangang Bilog ang mga Prutas sa Bagong Taon?",
-  "q": "Bakit kaya nagiging sagisag ng kasaganaan ang hugis ng isang prutas?"
+  "q": "Bakit kaya bilog na prutas ang pinipili sa Bagong Taon?",
+  "q2": "Kahit magkaiba ang bilang ng prutas, pareho kaya ang hinihiling ng mga pamilya?",
+  "refs": [
+   "ABS-CBN News. (2017, December 31). Alamin: Mga ‘pang-akit ng swerte’ at ‘iwas-malas’ sa bagong taon. https://www.abs-cbn.com/life/12/31/17/alamin-mga-pang-akit-ng-swerte-at-iwas-malas-sa-bagong-taon",
+   "DA Press Office. (2020, December 30). Buy local fruits for New Year’s celeb urges DA chief. Department of Agriculture. https://www.da.gov.ph/buy-local-fruits-for-new-years-celeb-urges-da-chief/",
+   "Filipinos and their New Year celebration. (2012, December 13). A Plus English Academy. https://aplusacademyiloilo.blogspot.com/2012/12/filipinos-and-their-new-year-celebration.html",
+   "Jakaria-Patulada, Z. A. (n.d.). The “hunt for 12+ round fruits” begins. National Nutrition Council. https://nnc.gov.ph/luzon-region/the-hunt-for-12-round-fruits-begins/",
+   "Santos, J. (2021, December 31). Alamin: Mga pagkain, may simbolo rin ng suwerte sa Bagong Taon? GMA News. https://www.gmanetwork.com/news/balitambayan/talakayan/816592/alamin-mga-pagkain-may-simbolo-rin-ng-suwerte-sa-bagong-taon/story/"
+  ]
  },
  {
   "id": "N13",
-  "d": "Sundan ang kasaysayan ng Disyembre 25 bilang araw ng pagdiriwang ng Pasko.",
+  "d": "Kung iisa ang petsa ng dalawang pagdiriwang sa sinaunang Roma, sapat na ba iyon para malaman kung alin ang nauna? May isa pang paliwanag na nagsisimula sa Marso 25 (Augustine, 1887, Book IV, chap. 5; Nothaft, 2012). Ano ang mas gusto mong siyasatin pa tungkol sa petsa ng Pasko?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Kasaysayan",
   "t": "Bakit Disyembre 25 ang Pasko?",
-  "q": "Paano natin maihihiwalay ang petsa ng paggunita sa petsa ng isang pangyayari?"
+  "q": "Magkaiba ba ang araw ng paggunita at ang mismong araw ng pangyayari?",
+  "q2": "Ano ang hindi kayang patunayan ng magkaparehong petsa?",
+  "refs": [
+   "Augustine. (1887). On the Trinity, Book IV (A. W. Haddan, Trans.). New Advent. https://www.newadvent.org/fathers/130104.htm",
+   "The chronography of 354 AD. Part 6: The calendar of Philocalus. (2006). The Tertullian Project. https://www.tertullian.org/fathers/chronography_of_354_06_calendar.htm",
+   "The chronography of 354 AD. Part 12: Commemorations of the martyrs. (2006). The Tertullian Project. https://www.tertullian.org/fathers/chronography_of_354_12_depositions_martyrs.htm",
+   "Moss, C., & Foa, M. J. (2025, December 22). The curious connection between Christmas and Rome’s Saturnalia. National Geographic. https://www.nationalgeographic.com/history/article/christmas-jesus-birthday-ancient-rome-saturnalia-sol-invictus",
+   "New American Bible, revised edition. (2011). United States Conference of Catholic Bishops. https://bible.usccb.org/bible",
+   "Nothaft, C. P. E. (2012). The origins of the Christmas date: Some recent trends in historical research. Church History, 81(4), 903–911. https://doi.org/10.1017/S0009640712001941"
+  ]
  },
  {
   "id": "N14",
-  "d": "Madalas itong pangwakas sa panalangin. Alamin ang kahulugan ng “Amen” bilang pagpapahayag ng pagsang-ayon.",
+  "d": "Sa Nehemias 8:6, ang mga tao ang sumagot ng “Amen, amen.” Sa Juan 3:3, si Hesus mismo ang nagsimula ng kanyang sagot sa dalawang “Amen.” Sa susunod na marinig mo ang Amen sa hapag-kainan, kaninong boses ang maaalala mo?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Pananampalataya",
   "t": "Ano ang Ibig Sabihin ng “Amen”?",
-  "q": "Paano nagbabago ang kahulugan ng isang salita ayon sa nagsasabi at sa pagkakataon?"
+  "q": "Ano ang ipinahahayag ng salitang “Amen”?",
+  "q2": "Ano kaya ang pakiramdam ng sabay-sabay na pagtugon?",
+  "refs": [
+   "Catholic Church. (n.d.-a). Amen (Catechism of the Catholic Church, paras. 1061–1065). The Holy See. https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/amen.html",
+   "Catholic Church. (n.d.-b). The final doxology (Catechism of the Catholic Church, paras. 2855–2856). The Holy See. https://www.vatican.va/content/catechism/en/part_four/section_two/article_4.index.html",
+   "Magandang Balita Biblia. (2012). Philippine Bible Society. https://www.biblegateway.com/passage/?search=Juan+3%3A1-3&version=MBBTAG",
+   "New American Bible, revised edition. (2011). United States Conference of Catholic Bishops. https://bible.usccb.org/bible",
+   "SBL Greek New Testament. (2010). Society of Biblical Literature & Logos Bible Software. https://www.biblegateway.com/passage/?search=John+3%3A3&version=SBLGNT",
+   "St. Leander Catholic Church. (n.d.). Ang banal na misa (Tagalog Missal). https://stleanderchurch.org/ang-banal-na-misa-tagalog-missal/"
+  ]
  },
  {
   "id": "N15",
-  "d": "Ihambing ang kuwento ng mga pantas sa mga detalyeng naging bahagi ng tradisyon ng Tatlong Hari.",
+  "d": "Tatlo ang uri ng handog sa Mateo 2:1–12, pero walang binanggit na bilang ng mga pantas. Sa isang salaysay na isinulat makalipas ang maraming siglo, labindalawa sila, apat para sa bawat uri ng handog (Solomon of Basra, 1886, kabanata 39). Ikaw, anong kuwento ang narinig mo noong bata ka?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Pananampalataya",
   "t": "Bakit Tinatawag na Tatlong Hari ang mga Pantas?",
-  "q": "Aling mga detalye ang makikita sa teksto at alin ang bahagi ng sumunod na tradisyon?"
+  "q": "Bakit kaya tatlo ang madalas nating inilalarawang pantas?",
+  "q2": "Ano ang pagkakaiba ng bilang ng handog at bilang ng naghandog?",
+  "refs": [
+   "Metzger, B. M. (1980). New Testament studies: Philological, versional, and patristic. Brill. https://gwern.net/doc/history/1980-metzger.pdf",
+   "Nanko-Fernández, C. M. (2025, January 1). The Epiphany. Catholic Theological Union. https://learn.ctu.edu/the-epiphany/",
+   "New American Bible, revised edition. (2011). United States Conference of Catholic Bishops. https://bible.usccb.org/bible",
+   "Retzloff, B. (2024, January 4). Magi from the East enter the Nativity scene. University of Dayton. https://udayton.edu/blogs/marianlibrary/2024-01-04-magi-from-the-east-enter-the-nativity-scene.php",
+   "Solomon of Basra. (1886). The book of the bee (E. A. Wallis Budge, Trans.). Clarendon Press. https://www.sermonindex.net/fathers/downloads/solomon-of-basra-book-of-the-bee-budge-english.pdf#page=75"
+  ]
  },
  {
   "id": "N16",
-  "d": "Sa likod ng nakasarang pinto, dalawang salita ang nagpapakilala sa dumarating.",
+  "d": "“Tao po!” Ano ang sagot sa inyo, “Sino ’yan?” o “Tuloy po kayo”? Sa Masakím ni Andrés Pascual (1910/2006, p. 15), saka pa lang umakyat ang dalawang bisita nang marinig ang “Magtuloy kayo.” May mga kuwentong nag-uugnay sa bati sa aswang o espiritu (ahowitt, 2020; Limos, 2020). Hindi pa tiyak kung doon talaga nagsimula ang pagbating ito.",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Wika at kilos",
   "t": "Bakit “Tao Po” ang Sinasabi Natin Kapag Kumakatok?",
-  "q": "Ano ang nagagawa ng “Tao po” bago pa man buksan ang pinto?"
+  "q": "Ano ang naipaaabot ng “Tao po” bago pa bumukas ang pinto?",
+  "q2": "Ano kaya ang nararamdaman ng taong nasa loob?",
+  "refs": [
+   "ahowitt. (2020, April 29). Tao po– Filipino superstition. USC Digital Folklore Archives. https://folklore.usc.edu/tao-po-filipino-superstition/",
+   "Limos, M. A. (2020, February 11). Puwera usog, tao po, and tabi po: The curious history of three Filipino phrases. Esquire Philippines. https://www.esquiremag.ph/long-reads/features/puwera-usog-meaning-and-history-a00293-20200211",
+   "Northern Illinois University. (n.d.). Everyday traditions. SEAsite. https://seasite.niu.edu/SEABusiness/Tagalog_Business_Materials/businessvocabs/Business_Cultural_Scenarios/everyday_traditions.htm",
+   "Pascual, A. (2006). Masakím. Project Gutenberg. (Original work published 1910). https://www.gutenberg.org/cache/epub/18386/pg18386-images.html",
+   "Pinoy Dictionary. (n.d.). Tao po. In Tagalog dictionary. Retrieved December 20, 2026, from https://tagalog.pinoydictionary.com/list/t/50/"
+  ]
  },
  {
   "id": "N17",
-  "d": "Isang kilos ng labi ang maaaring magturo ng direksiyon. Tuklasin kung paano tayo nagkakaintindihan kahit walang salita.",
+  "d": "Kapag may itinuro ka gamit ang nguso, saan ka nakatingin? Sa mga tagpong pinag-aralan sa Laos, iminungkahi ni Enfield (2001) na ang pagnguso ay hudyat para sundan ang tingin ng nagsasalita. Sa inyo, sino ang kayang magbigay ng direksiyon nang walang sinasabi?",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Wika at kilos",
   "t": "Bakit Nguso ang Ginagamit Nating Panturo?",
-  "q": "Paano maaaring maunawaan sa ibang lugar ang kilos na pamilyar sa atin?"
+  "q": "Bakit minsan sapat na ang nguso para magturo?",
+  "q2": "Paano kung hindi pamilyar sa kilos na ito ang kausap mo?",
+  "refs": [
+   "Enfield, N. J. (2001). ‘Lip-pointing’: A discussion of form and function with reference to data from Laos. Gesture, 1(2), 185–211. https://doi.org/10.1075/gest.1.2.06enf",
+   "Enfield, N. J. (2009). The anatomy of meaning: Speech, gesture, and composite utterances. Cambridge University Press. https://doi.org/10.1017/CBO9780511576737",
+   "Ewe, K., & Yuhico, M. (2021, April 13). Why do Filipinos point with their mouth? VICE. https://www.vice.com/en/article/why-filipinos-point-mouth-explained/"
+  ]
  },
  {
   "id": "N18",
-  "d": "Sa mga kuwento tungkol sa tikbalang, ang pamilyar na daan ay biglang nagiging palaisipan.",
+  "d": "Sa isang bersiyon ng kuwentong-bayan, panlaban daw sa panlilinlang ng tikbalang ang pagbabaligtad ng damit (Bolando, 2013). Tala ito ng isang paniniwala, hindi patunay na tikbalang ang sanhi ng pagkaligaw. Sa eksperimento nina Souman et al. (2009), paulit-ulit na naglakad nang paikot ang mga kalahok kapag hindi nila tanaw ang araw, pero hindi sinubok kung nakatutulong ang pagbabaligtad ng damit.",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Kuwentong-bayan",
   "t": "Bakit Sinasabing Naliligaw ang Tao Kapag Pinaglalaruan ng Tikbalang?",
-  "q": "Ano ang naituturo ng mga kuwento tungkol sa pagkaligaw at pag-iingat?"
+  "q": "Bakit kaya naiuugnay sa tikbalang ang pagkaligaw?",
+  "q2": "Ano ang una mong hahanapin kapag hindi mo na kilala ang daan?",
+  "refs": [
+   "Bolando, A. J. (2013, October 31). 5 top Pinoy frightening creatures. The Philippine Star. https://www.philstar.com/news-commentary/2013/10/31/1250766/5-top-pinoy-frightening-creatures",
+   "Souman, J. L., Frissen, I., Sreenivasa, M. N., & Ernst, M. O. (2009). Walking straight into circles. Current Biology, 19(18), 1538–1542. https://doi.org/10.1016/j.cub.2009.07.053"
+  ]
  },
  {
   "id": "N19",
-  "d": "May kasaysayan ang titik X sa pinaikling anyo ng Christmas. Suriin muna ang pinagmulan nito bago magbigay ng kahulugan.",
+  "d": "May tala na ng paggamit ng “Xmas” noon pang 1755 (Rawson, 2011). Ang X ay mula sa chi (Χ), ang unang titik ng salitang Griyego na Χριστός (Christos). Sa isang pahina ng Book of Kells, pinalaki at pinalamutian ang unang dalawang titik ng salitang ito, ang chi (Χ) at rho (Ρ) (Moss, 2024).",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Wika at kilos",
   "t": "Bakit May X sa Xmas?",
-  "q": "Ano ang kailangan nating malaman tungkol sa kasaysayan ng isang titik bago husgahan ang gamit nito?"
+  "q": "Nagbago ba ang tingin mo sa “Xmas” nang malaman mo ang pinagmulan ng X?",
+  "q2": "Kailan kaya nagiging sanhi ng hindi pagkakaunawaan ang pagpapaikli ng salita?",
+  "refs": [
+   "Moss, R. (2024, January 22). The mysteries of The Book of Kells — from monks on magic mushrooms to superhuman detail. Trinity College Dublin. https://www.tcd.ie/news_events/articles/2024/uncovering-the-mysteries-of-the-book-of-kells/",
+   "Rawson, H. (2011, December 19). Merry Xmas. About Words – Cambridge Dictionary Blog. https://dictionaryblog.cambridge.org/2011/12/19/merry-xmas/"
+  ]
  },
  {
   "id": "N20",
-  "d": "Sa panahon ng pangangaroling, nagagamit ang “patawad” upang magalang na tumanggi.",
+  "d": "Kapag “Patawad” ang sagot, may mga batang nagpapalit ng linya sa kanta mula sa “ang babait ninyo” tungo sa “ang babarat ninyo.” Naikuwento ni Bangayan (2012) ang birong ito at ang paggamit ng “patawad” kapag walang maibigay ang maybahay. Walang binanggit na petsa kung kailan nagsimula ang ganitong sagutan.",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Wika at kilos",
   "t": "Bakit “Patawad” ang Sinasabi Natin sa mga Nangangaroling?",
-  "q": "Paano nakatutulong ang salitang “patawad” sa isang magalang na pagtanggi?"
+  "q": "Bakit “Patawad” ang sagot sa mga nangangaroling?",
+  "q2": "Ano kaya ang pakiramdam ng batang nakarinig nito?",
+  "refs": [
+   "Bangayan, S. J. S. (2012, December 22). Caroling: A Pinoy tradition with English roots. Tinig ng Plaridel. https://www.tinigngplaridel.net/caroling-a-pinoy-tradition-with-english-roots/"
+  ]
  },
  {
   "id": "N21",
-  "d": "Mula sa pangangati ng palad hanggang sa inaasahang pagdating ng pera, subukin kung paano nabubuo ang isang hinuha.",
+  "d": "Kapag kaliwang palad ang nangati, gastos ba o suwerte? Sa bersiyong inilathala sa Pang-Masa, may pagkakagastusan ka raw (Fortuna, 2014). Pero sa paniniwalang naitala sa New Brunswick at New England, may matatanggap ka raw na pera bago matapos ang linggo kung ikukuskos mo sa kahoy ang kaliwang kamay mo (Bergen, 1896, p. 88).\n\nKung para sa atin ay patunay ang pagdating ng ₱500 pero binabalewala natin ang siyam na beses na walang dumating, maaaring halimbawa ito ng confirmation bias. Mas binibigyan natin ng bigat ang mga pangyayaring tugma sa pinaniniwalaan natin (Nickerson, 1998).",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Paniniwala at tradisyon",
   "t": "Bakit Sinasabing May Pera Kapag Makati ang Palad?",
-  "q": "Ano ang itatala mo para masuri ang paniniwala maging sa mga araw na walang natanggap na pera?"
+  "q": "Bakit kaya naiuugnay ang makating palad sa pera?",
+  "q2": "Naaalala rin ba natin kapag hindi nagkatotoo ang inaasahan?",
+  "refs": [
+   "Bergen, F. D. (Ed.). (1896). Current superstitions: Collected from the oral tradition of English speaking folk. Houghton, Mifflin and Company. https://www.gutenberg.org/files/18992/18992-h/18992-h.htm",
+   "Fortuna. (2014, March 16). 10 sinaunang pamahiin. Pang-Masa. https://www.philstar.com/pang-masa/para-malibang/2014/03/16/1301411/10-sinaunang-pamahiin",
+   "Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. Review of General Psychology, 2(2), 175–220. https://doi.org/10.1037/1089-2680.2.2.175"
+  ]
  },
  {
   "id": "N22",
-  "d": "Sa maikling salitang “Ingat,” naipahahayag ang pag-aalala kahit tapos na ang usapan.",
+  "d": "Sa wikang Malay, ang “ingat” ay maaari ring mangahulugang “maalala” (Blust et al., n.d.). Sa gabay ng UP Diliman, makikita ang “Ingat po!” bilang isang paraan ng pamamaalam (School of Urban and Regional Planning, University of the Philippines Diliman, n.d.). May tala rin si Plasencia (1589/1903) na may mga Tagalog na umuuwi kapag may nakasalubong silang bumahing, pero wala siyang sinabing doon nagmula ang pamamaalam na “Ingat.”",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Ugnayan at pananagutan",
   "t": "Bakit “Ingat” ang Sinasabi Natin Kapag Nagpapaalam?",
-  "q": "Anong damdamin ang maaaring ipahayag ng isang maikling paalam?"
+  "q": "Ano ang ibig mong sabihin kapag sinasabi mong “Ingat”?",
+  "q2": "Kailan naging mahalaga sa iyo ang simpleng paalam na ito?",
+  "refs": [
+   "Blust, R., Trussel, S., Smith, A. D., & Forkel, R. (Eds.). (n.d.). *iŋat. In Austronesian comparative dictionary online. Retrieved December 28, 2026, from https://acd.clld.org/cognatesets/26590",
+   "Plasencia, J. de. (1903). Customs of the Tagalogs (two relations). In E. H. Blair & J. A. Robertson (Eds.), The Philippine Islands, 1493–1898 (Vol. 7, pp. 173–186). The Arthur H. Clark Company. (Original work written 1589) https://www.gutenberg.org/files/13701/13701-h/13701-h.htm",
+   "School of Urban and Regional Planning, University of the Philippines Diliman. (n.d.). SPRING. https://www.surp.upd.edu.ph/spring.html"
+  ]
  },
  {
   "id": "N23",
-  "d": "Alamin kung bakit iniuugnay ng ilang pamilya ang direksiyon ng paa sa pagtulog sa mga kaugalian tungkol sa kamatayan.",
+  "d": "Sa kolum ni Fortuna (2019), “posisyon ng patay” ang tawag sa paghigang nakaturo ang mga paa sa pinto ng kuwarto. Sa tala ni Rotor (2016, blg. 13), paa ang nauuna sa paglabas ng yumao, samantalang sa Boston, ang inilarawan ay ang puwesto ng yumao habang nakaburol (Bergen, 1896, blg. 1242). May kuwento rin tungkol sa pagtulog mula sa isang pamilyang Tsino (feldfebe, 2016), pero hindi mapatutunayan ng mga talang ito kung saan nagmula ang pamahiin sa Pilipinas o kung may panganib sa ganitong paghiga.",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Paniniwala at tradisyon",
   "t": "Bakit Bawal Matulog na Nakaharap ang Paa sa Pinto?",
-  "q": "Bakit maaaring magkaiba ang paliwanag ng dalawang pamilya sa ayos ng kanilang higaan?"
+  "q": "Bakit kaya may tuntunin tungkol sa direksiyon ng paa sa pagtulog?",
+  "q2": "Ano ang mararamdaman mo kung iba ang nakasanayan sa bahay na tinutuluyan mo?",
+  "refs": [
+   "Bergen, F. D. (Ed.). (1896). Current superstitions: Collected from the oral tradition of English speaking folk. Houghton, Mifflin and Company. https://www.gutenberg.org/files/18992/18992-h/18992-h.htm",
+   "feldfebe. (2016, April 28). Chinese superstition: Bed facing the doorway. USC Digital Folklore Archives. https://folklore.usc.edu/chinese-superstition-bed-facing-the-doorway/",
+   "Fortuna. (2019, May 25). Wedding bouquet. Pang-Masa. https://www.philstar.com/pang-masa/para-malibang/2019/05/25/1920724/wedding-bouquet",
+   "Rotor, A. V. (2016, January 27). A portfolio of superstitious beliefs 2: Bed must not face the door, otherwise the sleeping person will become a victim of bangongot (mysterious death in sleep). Living with Nature – School on Blog by Dr. Abercio V. Rotor. https://avrotor.blogspot.com/2016/01/a-portfolio-of-superstitious-beliefs-2_27.html"
+  ]
  },
  {
   "id": "N24",
-  "d": "Tuklasin ang kahulugan ng ingay sa pagsalubong sa Bagong Taon at ang epekto nito sa kapwa.",
+  "d": "“I-uli ang among buwan!” o “Ibalik mo ang aming buwan!” ang sigaw na itinala ni Putong (1965, Kabanata VII, blg. 1) sa Bohol habang kinakalampag ang mga lata. Sa Panitan, Capiz, mga gong at kahon naman ang pinapalo (Panitan, Capiz, n.d., p. 5). Parehong tungkol sa eklipse ang mga tala, kaya hindi sapat ang mga ito para sabihing sa kuwento ng Bakunawa nagmula ang pag-iingay natin sa Bagong Taon.",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Paniniwala at tradisyon",
   "t": "Bakit Kailangang Mag-ingay sa Bagong Taon?",
-  "q": "Paano maipagdiriwang ang Bagong Taon nang may malasakit sa sensitibo sa ingay?"
+  "q": "Ano ang kahulugan ng ingay sa pagsalubong sa Bagong Taon?",
+  "q2": "Paano kaya makapagdiriwang nang hindi nakagagambala?",
+  "refs": [
+   "Panitan, Capiz [Historical data papers]. (n.d.). National Historical Commission of the Philippines. https://memory.nhcp.gov.ph/wp-content/uploads/2023/11/Panitan-Capiz-Historical-Data-Papers.pdf#page=31",
+   "Putong, C. (1965). Bohol and its people. https://memory.nhcp.gov.ph/wp-content/uploads/2024/03/Putong-Bohol-and-its-People-1965.pdf#page=36"
+  ]
  },
  {
   "id": "N25",
-  "d": "Balikan kung paano naging unang araw ng taon ang Enero 1 sa kalendaryong ginagamit natin.",
+  "d": "Noong 153 BCE, nagsimulang manungkulan ang mga bagong konsul ng Roma tuwing Enero 1 (Rehberger, n.d.). Ayon sa buod ng kasaysayan ni Livy, isang pag-aalsa sa Hispania ang dahilan ng paglipat ng petsa (“Livy,” 2019, 47.13–47.14). Mahigit isang siglo pa ang lumipas bago nagkabisa ang kalendaryong Julian noong 45 BCE (Bikos, n.d.).",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Kasaysayan",
   "t": "Bakit Enero 1 ang Simula ng Taon?",
-  "q": "Bakit mahalagang magkasundo sa simula ng taon kung magkakaiba ang mga kalendaryo?"
+  "q": "Bakit kaya kailangan natin ng napagkasunduang simula ng taon?",
+  "q2": "Ano ang magiging mahirap kung magkakaiba ang ating kalendaryo?",
+  "refs": [
+   "Bikos, K. (n.d.). The Julian calendar. timeanddate.com. https://www.timeanddate.com/calendar/julian-calendar.html",
+   "Livy: Periochae, book 47 (J. Lendering, Trans.). (2019, February 21). Livius.org. https://www.livius.org/sources/content/livy?level=10.2",
+   "Rehberger, G. (n.d.). January is the first month of the year. timeanddate.com. https://www.timeanddate.com/calendar/months/january.html"
+  ]
  },
  {
   "id": "N26",
-  "d": "Ang pagpuno sa bigasan sa bisperas ng Bagong Taon ay maaaring magpahayag ng pag-asang laging may pagkain ang pamilya.",
+  "d": "Noong 2002, iniulat na ni Felix delos Santos ang kaugaliang punuin ang bigasan at iba pang lalagyan sa kusina sa pag-asang magiging masagana ang bagong taon. Sa Matsu, may kahawig na kaugalian sa bisperas ng Bagong Taong Lunar (Nangan Township Office, n.d.). Walang tiyak na tala sa mga sangguniang ito kung saan o kailan nagsimula ang pamahiin sa Pilipinas.",
   "s": 0,
   "g": "Nakagisnan",
   "a": "Pagkain at kultura",
   "t": "Bakit Kailangang Punuin ang Bigasan Bago Magbagong Taon?",
-  "q": "Ano ang maaaring isagisag ng punong bigasan para sa isang pamilyang nagtitipid?"
+  "q": "Ano kaya ang ibig sabihin ng punong bigasan sa isang pamilya?",
+  "q2": "Ano pa ang nagbibigay sa atin ng kapanatagan sa bagong taon?",
+  "refs": [
+   "delos Santos, F. (2002, December 31). Ang New Year ng mga Pinoy. Philstar.com. https://www.philstar.com/bansa/2002/12/31/189910/ang-new-year-ng-mga-pinoy",
+   "Nangan Township Office. (n.d.). Dì yī zhāng: Suìshí jiéqìng [Chapter 1: Seasonal festivals]. https://www.nankan.gov.tw/chhtml/Detail/2421?mcid=32900",
+   "National Museum of the Philippines, Ethnology Division. (2022, November 30). Bulul and the socio-cultural significance of rice. National Museum of the Philippines. https://www.nationalmuseum.gov.ph/2022/11/30/bulul-and-the-socio-cultural-significance-of-rice/",
+   "Pedero, D. (2006, December 26). Fun and sensible rites to ring in the New Year. The Philippine Star. https://www.philstar.com/lifestyle/health-and-family/2006/12/26/376865/fun-and-sensible-rites-ring-new-year"
+  ]
  },
  {
   "id": "T01",
-  "d": "A ring makes its wearer invisible. What happens to a person's sense of justice when no one can see their choices?",
+  "d": "If you could become invisible and get away with anything, would you still choose to do what is right?\n\nYour boss congratulates you privately for an idea that came from a coworker. You could reply with a simple “Thank you.” What would you add to those two words?\n\nIn Book II, Glaucon tells the story to challenge Socrates. How would you answer him?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Ethics and responsibility",
   "t": "The Ring of Gyges",
-  "q": "Would you give someone credit for an idea if no one could discover the omission?"
+  "q": "Would you give someone credit for an idea if no one could discover the omission?",
+  "q2": "How might your coworker feel if you said nothing?",
+  "refs": [
+   "Plato. (1998). The republic (B. Jowett, Trans.). Project Gutenberg. https://www.gutenberg.org/ebooks/1497 (Original work published ca. 375 B.C.E.)"
+  ]
  },
  {
   "id": "T02",
-  "d": "A surprising test score opens a gap between confidence and skill. Explore how feedback can help us notice what we have missed.",
+  "d": "Have you ever walked out of an exam feeling confident, only to discover that you got a much lower score than you expected?\n\nImagine getting your test paper back. You can ask about one answer you got wrong. Would you pick the one you guessed or the one you felt sure about?\n\nThe researchers also tried teaching participants some of the skills the test required. For low scorers, that training helped them see where they’d gone wrong.",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Self-awareness",
   "t": "The Dunning–Kruger Effect",
-  "q": "What evidence would help you judge your own skill more accurately?"
+  "q": "What evidence would help you judge your own skill more accurately?",
+  "q2": "How might you ask for feedback when the answer you felt sure of turns out to be wrong?",
+  "refs": [
+   "Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one’s own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121–1134. https://doi.org/10.1037/0022-3514.77.6.1121"
+  ]
  },
  {
   "id": "T03",
-  "d": "A ship is repaired one plank at a time until none of the original wood remains. Decide what makes it the same ship.",
+  "d": "Two ships sit in the harbor. You have one plaque that says, “The ship that brought Theseus home.”\n\nPlutarch tells us about the repairs. Centuries later, Thomas Hobbes asks us to picture a second ship built from the discarded planks.\n\nWhat’s something you’ve repaired so many times that only you remember how it looked when you first got it?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Identity and change",
   "t": "The Ship of Theseus",
-  "q": "How much can something change before it loses its identity?"
+  "q": "How much can something change before it loses its identity?",
+  "q2": "If you could place the plaque on only one ship, which part of its history would matter most?",
+  "refs": [
+   "Hobbes, T. (1656). Elements of philosophy, the first section, concerning body. R. & W. Leybourn. (Original work published 1655)",
+   "Plutarch. (n.d.). Life of Theseus, 23 (B. Perrin, Trans.). Lexundria. https://lexundria.com/plut_thes/23/prr"
+  ]
  },
  {
   "id": "T04",
-  "d": "Prisoners who have only seen shadows encounter a different account of reality. Consider why the truth might be hard to accept.",
+  "d": "Have you ever been so certain about something, only to discover that you were seeing just part of the truth?\n\nHave you ever misunderstood someone’s silence, only to discover later that their reason was completely different from what you imagined?\n\nWhat did that experience teach you?\n\nPlato tells the story of the cave in Book VII.",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Knowledge and perception",
   "t": "Plato’s Allegory of the Cave",
-  "q": "What would persuade you to reconsider something you had always taken for granted?"
+  "q": "What would persuade you to reconsider something you had always taken for granted?",
+  "q2": "What question could you ask someone before deciding what their silence means?",
+  "refs": [
+   "Plato. (1998). The republic (B. Jowett, Trans.). Project Gutenberg. https://www.gutenberg.org/ebooks/1497 (Original work published ca. 375 B.C.E.)"
+  ]
  },
  {
   "id": "T05",
-  "d": "In a crowd, each witness may expect someone else to act. Explore how a single person can break the hesitation.",
+  "d": "A man collapses at a crowded bus terminal. You look around and think, “Surely someone has already called for help.”\n\nHow likely are you to step in? How likely is it that someone in the crowd will step in?\n\nThose questions can have different answers. In a study of real public conflicts captured on camera, at least one person intervened in roughly nine out of ten cases.\n\nHave you ever seen one person break the hesitation and others follow?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Ethics and responsibility",
   "t": "The Bystander Effect",
-  "q": "How could you make it clear who should call for help when a crowd is watching?"
+  "q": "Why might a crowd make someone hesitate to help?",
+  "q2": "What words could you use to ask one specific person to call for help?",
+  "refs": [
+   "Darley, J. M., & Latané, B. (1968). Bystander intervention in emergencies: Diffusion of responsibility. Journal of Personality and Social Psychology, 8(4), 377–383. https://doi.org/10.1037/h0025589",
+   "Philpot, R., Liebst, L. S., Levine, M., Bernasco, W., & Lindegaard, M. R. (2020). Would I be helped? Cross-national CCTV footage shows that intervention is the norm in public conflicts. American Psychologist, 75(1), 66–75. https://doi.org/10.1037/amp0000469"
+  ]
  },
  {
   "id": "T06",
-  "d": "A runaway trolley approaches a junction. One decision changes who will be harmed and who bears responsibility.",
+  "d": "A runaway trolley is heading toward five workers. You can pull a lever to divert it, but one worker on the other track will die.\n\nThink of a team that keeps asking the same person to work late so everyone else can go home on time.\n\nWhen a decision helps the majority, who gets a say in whether the cost is fair?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Ethics and responsibility",
   "t": "The Trolley Problem",
-  "q": "Which matters more to your choice, the outcome or how it comes about?"
+  "q": "Which matters more to your choice, the outcome or how it comes about?",
+  "q2": "How would your decision change if you had to explain it to the person put at risk?",
+  "refs": [
+   "Foot, P. (1967). The problem of abortion and the doctrine of the double effect. Oxford Review, 5, 5–15. https://spot.colorado.edu/~heathwoo/phil3100%2CSP09/foot.pdf",
+   "Thomson, J. J. (1985). The trolley problem. The Yale Law Journal, 94(6), 1395–1415. https://doi.org/10.2307/796133"
+  ]
  },
  {
   "id": "T07",
-  "d": "A long-awaited reward becomes part of everyday life. Explore why a change in good fortune can start to feel ordinary.",
+  "d": "Remember the day you finally bought the phone you’d been saving for?\n\nA classic study compared lottery winners with people who hadn’t won. One detail I keep coming back to is that the researchers asked about small pleasures, too.\n\nWhich everyday pleasure would you miss most if it disappeared tomorrow?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Desire and satisfaction",
   "t": "The Hedonic Treadmill",
-  "q": "Why might something you once wanted badly begin to feel ordinary?"
+  "q": "Why might something you once wanted badly begin to feel ordinary?",
+  "q2": "How might remembering the first day you owned something affect your decision to replace it?",
+  "refs": [
+   "Brickman, P., Coates, D., & Janoff-Bulman, R. (1978). Lottery winners and accident victims: Is happiness relative? Journal of Personality and Social Psychology, 36(8), 917–927. https://doi.org/10.1037/0022-3514.36.8.917"
+  ]
  },
  {
   "id": "T08",
-  "d": "A machine can give you the feeling of living your ideal life. Would you plug in?",
+  "d": "You open a package and find a published novel with your name on the cover. You remember every late night you spent writing it.\n\nTry asking the question twice. Would you plug in today? If you learned you were already connected, would you unplug?\n\nFelipe De Brigard explored how starting from a familiar situation might influence our answers. Did yours change?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Knowledge and perception",
   "t": "The Experience Machine",
-  "q": "Would a perfect experience still matter if you knew it was simulated?"
+  "q": "Would a perfect experience still matter if you knew it was simulated?",
+  "q2": "What would you miss if you remembered writing a novel but had never actually written it?",
+  "refs": [
+   "De Brigard, F. (2010). If you like it, does it matter if it’s real? Philosophical Psychology, 23(1), 43–57. https://doi.org/10.1080/09515080903532290",
+   "Nozick, R. (1974). Anarchy, state, and utopia. Basic Books."
+  ]
  },
  {
   "id": "T09",
-  "d": "Sisyphus must roll a boulder uphill again and again. Look for the part of his experience he can still choose.",
+  "d": "The boulder is almost at the top. One more push, and Sisyphus can finally rest.\n\nSomeone washes the dishes after dinner. By breakfast, the sink is full again.\n\nWhich task do you keep doing because of the person who benefits from it? Do they know what it means to you?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Meaning and purpose",
   "t": "The Myth of Sisyphus",
-  "q": "Can a task have meaning even when its outcome never changes?"
+  "q": "Can a task have meaning even when its outcome never changes?",
+  "q2": "Which part of an everyday routine could you still choose for yourself?",
+  "refs": [
+   "Camus, A. (1991). The myth of Sisyphus and other essays (J. O’Brien, Trans.). Vintage Books. (Original work published 1942)"
+  ]
  },
  {
   "id": "T10",
-  "d": "A man can claim the land he walks around before sunset. Each extra step takes him farther from his starting point.",
+  "d": "If you could own all the land you could walk around in a day, where would you turn back?\n\nThere’s a covered plate waiting on the table. You’ve worked late to give your family a better life, and everyone has already gone to bed.\n\nWhat would help you recognize your own turning point before sunset?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Desire and satisfaction",
   "t": "How Much Land Does a Man Need?",
-  "q": "When does wanting more begin to cost more than it gives?"
+  "q": "When does wanting more begin to cost more than it gives?",
+  "q2": "What might make it hard to turn back even after you had enough land?",
+  "refs": [
+   "Tolstoy, L. (1906). How much land does a man need? In Twenty-three tales (L. Maude & A. Maude, Trans.). Oxford University Press. (Original work published 1886)"
+  ]
  },
  {
   "id": "T11",
-  "d": "A dream of being a butterfly leaves the dreamer unsure which life is real.",
+  "d": "Have you ever had a dream that felt so real you needed a few seconds to remember who you were?\n\nThe butterfly dream closes Chapter 2 of the Zhuangzi. The classroom scene is our way of bringing that question about perspective into everyday life.\n\nIf you could sit in your old classroom for a minute, what would you want your teacher to understand about you?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Knowledge and perception",
   "t": "The Butterfly Dream",
-  "q": "What are two ways to interpret a quiet classmate’s silence?"
+  "q": "What are two ways to interpret a quiet classmate’s silence?",
+  "q2": "Which detail of the dream makes you question who is doing the dreaming?",
+  "refs": [
+   "Zhuangzi. (2013). The complete works of Zhuangzi (B. Watson, Trans.). Columbia University Press. https://cup.columbia.edu/book/the-complete-works-of-zhuangzi/9780231536509/"
+  ]
  },
  {
   "id": "T12",
-  "d": "Past investments can hold us to a choice long after its benefits have faded. Consider what should guide the next decision.",
+  "d": "You’re forty minutes into a movie you don’t like. Your friend wants to leave. So do you.\n\nIn a theater study, people who paid full price for season tickets attended more performances on average during the first half of the season than people who received discounts.\n\nThink of a project you’ve spent three evenings on. What could you gain by giving it another hour? What else could you do with that hour?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Decision-making",
   "t": "The Sunk Cost Fallacy",
-  "q": "Should time already spent decide how you spend your next hour?"
+  "q": "Should time already spent decide how you spend your next hour?",
+  "q2": "If the ticket had been free, would you still choose to finish the movie? Why?",
+  "refs": [
+   "Arkes, H. R., & Blumer, C. (1985). The psychology of sunk cost. Organizational Behavior and Human Decision Processes, 35(1), 124–140. https://doi.org/10.1016/0749-5978(85)90049-4"
+  ]
  },
  {
   "id": "T13",
-  "d": "As Ivan faces death, familiar signs of success begin to look different. Notice who offers him genuine comfort.",
+  "d": "When Ivan Ilyich dies, some of his colleagues start thinking about who might get his job.\n\nGerasim stays with Ivan for hours, supporting his legs to ease the pain. He can also speak honestly with Ivan about dying.\n\nWho has ever made a hard day easier for you simply by staying?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Care and compassion",
   "t": "The Death of Ivan Ilyich",
-  "q": "What is the difference between sounding concerned and actually caring for someone?"
+  "q": "What is the difference between sounding concerned and actually caring for someone?",
+  "q2": "What does Gerasim notice that the other people around Ivan seem to miss?",
+  "refs": [
+   "Tolstoy, L. (2012). The death of Ivan Ilyich (R. Pevear & L. Volokhonsky, Trans.). Vintage. (Original work published 1886)"
+  ]
  },
  {
   "id": "T14",
-  "d": "Each turn in a farmer’s fortunes changes the meaning of the last. Notice how quickly his neighbors pass judgment.",
+  "d": "A horse runs away. Bad luck, you’d say.\n\nOne thing I love about this story is that the old man questions the congratulations just as much as the sympathy.\n\nHas your view of a rejection ever changed after you found out what came next?\n\nThe frontier story appears in Chapter 18 of the Huainanzi.",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Judgment and uncertainty",
   "t": "The Chinese Farmer",
-  "q": "How soon can we judge whether a change in fortune is good or bad?"
+  "q": "How soon can we judge whether a change in fortune is good or bad?",
+  "q2": "Which event in the story most changed your first judgment of the farmer’s luck?",
+  "refs": [
+   "Liu, A. (2010). The Huainanzi: A guide to the theory and practice of government in early Han China (J. S. Major, S. A. Queen, A. S. Meyer, & H. D. Roth, Eds. & Trans.). Columbia University Press. https://doi.org/10.7312/majo14204"
+  ]
  },
  {
   "id": "T15",
-  "d": "Damocles takes a seat of power and notices the sword above him. The privileges now come with a price.",
+  "d": "Imagine sitting down to the finest meal of your life. A moment later, all you want is permission to leave.\n\nEveryone in the meeting agrees with your plan. On the way home, a question follows you. Did they think it would work, or were they afraid to tell you it wouldn’t?\n\nWhat responsibility did you only understand once the job became yours?\n\nCicero recounts the story in Book V of the Tusculan Disputations.",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Power and responsibility",
   "t": "The Sword of Damocles",
-  "q": "Would you still want someone’s position if you had to accept its risks?"
+  "q": "Would you still want someone’s position if you had to accept its risks?",
+  "q2": "What responsibility would you want to understand before taking someone else’s seat?",
+  "refs": [
+   "Cicero, M. T. (2005). Cicero’s Tusculan disputations (C. D. Yonge, Trans.). Project Gutenberg. https://www.gutenberg.org/ebooks/14988 (Original work published 45 B.C.E.)"
+  ]
  },
  {
   "id": "T16",
-  "d": "A court praises an outfit no one can see. Follow the pressure that keeps each person from speaking honestly.",
+  "d": "Have you ever nodded along in class because everyone else seemed to understand?\n\nOne small detail in the classroom scene is easy to miss. A student is about to ask a question. Then she sees her classmate nod and lowers her hand.\n\nHe’s just as lost as she is.\n\nHas someone ever asked the very question you were afraid to ask? How did it feel?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Social pressure",
   "t": "The Emperor’s New Clothes",
-  "q": "What makes it hard to name a problem everyone can see?"
+  "q": "What makes it hard to name a problem everyone can see?",
+  "q2": "What could a classmate say to make it easier for others to admit uncertainty?",
+  "refs": [
+   "Andersen, H. C. (n.d.). The emperor’s new clothes (J. Hersholt, Trans.). The Hans Christian Andersen Centre. https://andersen.sdu.dk/vaerk/hersholt/TheEmperorsNewClothes_e.html (Original work published 1837)"
+  ]
  },
  {
   "id": "T17",
-  "d": "Midas gets the power to turn everything he touches into gold. Even an ordinary meal becomes a test of his wish.",
+  "d": "How much gold would you give for a single piece of bread?\n\nIn Ovid’s account, even the river keeps a trace of Midas’s wish in its golden sands (Ovid, ca. 8 C.E./2000). Mary Shelley later gave Midas a golden rose in her play (Pascoe, 2003), while the Sunday shift is our own addition. What’s one family tradition you’d rearrange your week to keep?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Desire and satisfaction",
   "t": "The Golden Touch of King Midas",
-  "q": "What would lose its value if everything became gold?"
+  "q": "What would lose its value if everything became gold?",
+  "q2": "Which ordinary object would you most want Midas to have back, and why?",
+  "refs": [
+   "Ovid. (2000). The metamorphoses (A. S. Kline, Trans., Book XI, lines 85–145). Poetry in Translation. https://www.poetryintranslation.com/PITBR/Latin/Metamorph11.php (Original work published ca. 8 C.E.)",
+   "Pascoe, J. (2003). Proserpine and Midas. In E. Schor (Ed.), The Cambridge companion to Mary Shelley (pp. 180–190). Cambridge University Press. https://doi.org/10.1017/CCOL0521809843.012"
+  ]
  },
  {
   "id": "T18",
-  "d": "A fisherman returns to the sea with increasingly ambitious requests. Watch how each wish changes life at home.",
+  "d": "How long does it take for a dream home to feel too small?\n\nThe cottage and its garden come from Grimm and Grimm (1857/2002), while the first-night dinner on the floor is our own imagined scene. In a three-month study of 481 students, Sheldon and Lyubomirsky (2012) found that rising expectations can help explain why the joy of a positive change fades. What’s one small detail you still remember about your first night in a new home?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Desire and satisfaction",
   "t": "The Fisherman and His Wife",
-  "q": "When can a wish change how we treat someone else?"
+  "q": "When can a wish change how we treat someone else?",
+  "q2": "When might a wish start to cost more than the comfort it brings?",
+  "refs": [
+   "Grimm, J., & Grimm, W. (2002). The fisherman and his wife (D. L. Ashliman, Trans.). University of Pittsburgh. https://sites.pitt.edu/~dash/grimm019.html (Original work published 1857)",
+   "Sheldon, K. M., & Lyubomirsky, S. (2012). The challenge of staying happier: Testing the hedonic adaptation prevention model. Personality and Social Psychology Bulletin, 38(5), 670–680. https://doi.org/10.1177/0146167212436400"
+  ]
  },
  {
   "id": "T19",
-  "d": "A king seeks the right time, the most important person and the most important thing to do. A stranger interrupts his search.",
+  "d": "What if the most important thing you do today begins with an interruption?\n\nSometimes, giving someone our full attention is an act of kindness in itself.\n\nTolstoy’s (1903/1906) story invites us to reconsider how we use our time and whom we choose to help. Kelly (2016) also explores its relevance to living a more meaningful life. The parent-and-child scene is a modern illustration of this timeless lesson.\n\nWhen was the last time you put something aside because someone needed you?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Care and compassion",
   "t": "The Three Questions",
-  "q": "How can an interruption reveal what matters most right now?"
+  "q": "How can an interruption reveal what matters most right now?",
+  "q2": "Which of the king’s questions would you answer differently after meeting the stranger?",
+  "refs": [
+   "Kelly, J. D., IV. (2016). Your best life: Tolstoy’s three questions for life. Clinical Orthopaedics and Related Research, 474(5), 1122–1124. https://doi.org/10.1007/s11999-016-4775-6",
+   "Tolstoy, L. (1906). Three questions. In Twenty-three tales (L. Maude & A. Maude, Trans.). Oxford University Press. https://en.wikisource.org/wiki/Twenty-three_Tales/Three_Questions (Original work published 1903)"
+  ]
  },
  {
   "id": "T20",
-  "d": "A borrowed necklace goes missing after a party. A decision made in fear reshapes years of the couple’s life.",
+  "d": "You’ve lost something precious that a friend lent you. What would you say when she asks for it back?\n\nWhen Mathilde returns the case, her friend doesn’t even open it (Maupassant, 1884/1885). Fatmawati et al. (2026) explore how much of the story’s irony depends on what people take for granted. In our imagined office scene, what would you put in the first line of the message to your team?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Social pressure",
   "t": "The Necklace",
-  "q": "How might an honest conversation have changed the cost of a mistake?"
+  "q": "Why might Mathilde be afraid to tell the truth?",
+  "q2": "How might the story change if Mathilde told her friend the truth immediately?",
+  "refs": [
+   "Fatmawati, J., Salsabila, E., Susylowati, E., & Junaidi, J. (2026). Unspoken assumptions: A pragmatic presupposition analysis of irony in Maupassant’s short story “The Necklace.” Insan Cendekia: Jurnal Pendidikan dan Kebudayaan, 3(4). https://doi.org/10.56480/fbgb8g02",
+   "Maupassant, G. de. (1885). La parure [The necklace]. In Contes du jour et de la nuit (pp. 73–93). C. Marpon et E. Flammarion. https://fr.wikisource.org/wiki/Contes_du_jour_et_de_la_nuit/La_Parure (Original work published 1884)"
+  ]
  },
  {
   "id": "T21",
-  "d": "A young woman ties her hopes to the last leaf on a vine. Look closely at the quiet act behind what she sees.",
+  "d": "If your friend believed she had only as long as one leaf could hold on, what would you say?\n\nIn O. Henry’s story (1907), we know Johnsy is making plans again when she says she hopes to paint the Bay of Naples. Ameen and Ahmed (2025) explore how an image can carry a message, which is what the two coffees do in our imagined exam scene. What would you put in a photo to let a friend know you’re still saving them a seat?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Care and compassion",
   "t": "The Last Leaf",
-  "q": "How can a small work of art change what someone believes is possible?"
+  "q": "How can a small work of art change what someone believes is possible?",
+  "q2": "What small action could help someone feel less alone without making a promise you cannot keep?",
+  "refs": [
+   "Ameen, W. A., & Ahmed, M. H. (2025). A relevance theoretic analysis of O. Henrys’ The last leaf. Journal of University of Human Development, 11(3), 13–18. https://doi.org/10.21928/juhd.v11n3y2025.pp13-18",
+   "Henry, O. (1907). The trimmed lamp and other stories of the four million. McClure, Phillips & Co. https://www.gutenberg.org/ebooks/3707"
+  ]
  },
  {
   "id": "T22",
-  "d": "Two people must decide separately whether to cooperate. Each choice depends on what the other might do.",
+  "d": "Would you stay silent if the person in the next room could walk free by betraying you?\n\nIn the experiment, each of the 348 participants played just once, so nobody could return a favor in a later round (Charness et al., 2016). Ana and Ben’s office story is our fictional take on the dilemma Tucker illustrated with prisoners (Kuhn, 2025). If you were their manager, what would you look at instead of who stayed latest?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Decision-making",
   "t": "The Prisoner’s Dilemma",
-  "q": "How does uncertainty about another person’s choice affect cooperation?"
+  "q": "How does uncertainty about another person’s choice affect cooperation?",
+  "q2": "What would make cooperation easier if neither person could see the other’s decision?",
+  "refs": [
+   "Charness, G., Rigotti, L., & Rustichini, A. (2016). Social surplus determines cooperation rates in the one-shot Prisoner’s Dilemma. Games and Economic Behavior, 100, 113–124. https://doi.org/10.1016/j.geb.2016.08.010",
+   "Kuhn, S. (2025). Prisoner’s dilemma. In E. N. Zalta & U. Nodelman (Eds.), The Stanford encyclopedia of philosophy (Winter 2025 ed.). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/archives/win2025/entries/prisoner-dilemma/"
+  ]
  },
  {
   "id": "T23",
-  "d": "From high above the city, a statue sees suffering that passersby miss. A swallow helps him respond.",
+  "d": "If you felt a raindrop fall from a cloudless sky, would you look up?\n\nIn Wilde’s story (1888/1910), the swallow fans the sick boy with his wings after delivering the ruby. That small act stays with me because, as Fonseka (2024) points out, the swallow has gifts of his own to give. In our modern example, what do you think the daughter might understand about her father’s shoes years later?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Care and compassion",
   "t": "The Happy Prince",
-  "q": "Whose needs become visible when we look beyond appearances?"
+  "q": "Whose needs become visible when we look beyond appearances?",
+  "q2": "How could the people receiving help have a say in what they need?",
+  "refs": [
+   "Fonseka, E. A. G. (2024). Selfless commitment to the comfort of others: A critical reading of “The Happy Prince” by Oscar Wilde. American Research Journal of English and Literature, 10(1), 1–8. https://doi.org/10.21694/2378-9026.24001",
+   "Wilde, O. (1910). The happy prince and other tales (W. Crane & J. Hood, Illus.). David Nutt. https://www.gutenberg.org/files/902/902-h/902-h.htm (Original work published 1888)"
+  ]
  },
  {
   "id": "T24",
-  "d": "An embarrassing moment can feel obvious to everyone in the room. Explore how much attention others actually pay.",
+  "d": "You walk into a room wearing a T-shirt you’d hate to be seen in. Everyone is facing the door. How many people will remember what’s on your shirt?\n\nGilovich et al. (2000) asked people to name the singer on the shirt, so someone could have noticed the shirt without knowing who he was. The family chat is our own example of how we tend to start with what stands out to us when guessing what others see (Gilovich & Savitsky, 1999).\n\nWhen you open a group photo, whose face do you look at first?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Self-awareness",
   "t": "The Spotlight Effect",
-  "q": "How could you check whether others noticed a mistake as much as you did?"
+  "q": "How could you check whether others noticed a mistake as much as you did?",
+  "q2": "What would you tell a friend who thinks everyone remembers an embarrassing moment?",
+  "refs": [
+   "Gilovich, T., Medvec, V. H., & Savitsky, K. (2000). The spotlight effect in social judgment: An egocentric bias in estimates of the salience of one’s own actions and appearance. Journal of Personality and Social Psychology, 78(2), 211–222. https://doi.org/10.1037/0022-3514.78.2.211",
+   "Gilovich, T., & Savitsky, K. (1999). The spotlight effect and the illusion of transparency: Egocentric assessments of how we are seen by others. Current Directions in Psychological Science, 8(6), 165–168. https://doi.org/10.1111/1467-8721.00039"
+  ]
  },
  {
   "id": "T25",
-  "d": "Two people each give up a prized possession to buy a gift. Consider what their gifts reveal about love.",
+  "d": "It’s Christmas Eve. You have $1.87. What would you give the person you love?\n\nDella chooses a simple chain because it reminds her of Jim (Henry, 1905/2005). Abdulwahid et al. (2022) explore the symbolism of the couple’s treasures, and we imagined the two sisters to bring that idea into the present day. What’s a gift you remember because someone noticed a small detail about you?",
   "s": 1,
   "g": "Tales That Ask",
   "a": "Care and compassion",
   "t": "The Gift of the Magi",
-  "q": "What can a gift mean even when it can no longer be used as intended?"
+  "q": "What can a gift mean even when it can no longer be used as intended?",
+  "q2": "What detail shows that Jim and Della understood each other even before they opened their gifts?",
+  "refs": [
+   "Abdulwahid, B. K., Mohammed, B. Y., & Tofiq, T. Q. (2022). Symbolism in “The gift of the Magi” by O. Henry. Journal of Philology and Educational Sciences, 1(1), 38–50. https://doi.org/10.53898/jpes2022114",
+   "Henry, O. (2005). The gift of the Magi. Project Gutenberg. https://www.gutenberg.org/files/7256/7256-h/7256-h.htm (Original work published 1905)"
+  ]
  }
 ],edu=true,app=document.getElementById('app'),brand=document.title;
 const esc=t=>String(t??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'),base=edu?['nakagisnan','tales-that-ask']:['aralin','panitikan'],labels=edu?['Nakagisnan','Tales That Ask']:['Mga Aralin','Panitikang Filipino'],num=(a,b)=>a.localeCompare(b,'en',{numeric:true}),term=()=>[settings.year,settings.period,settings.dates].filter(Boolean).join(' · '),url=(u,label)=>/^https:\/\//i.test(u||'')?'<a class="btn" href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>':'',sections=(i)=>items.filter(x=>x.s===i);
@@ -487,21 +782,22 @@ function art(i){
  ][i];
  return '<svg class="art" aria-hidden="true" viewBox="0 0 540 192" preserveAspectRatio="xMidYMid slice"><rect width="540" height="192" fill="'+sky+'"/><circle fill="#ffda85" opacity=".68" cx="'+(i===1?435:110)+'" cy="64" r="40"/><path opacity=".42" fill="'+ink+'" d="M0 101Q84 71 176 121T353 117T540 90V192H0Z"/>'+star(63,44,.8)+star(485,34,1)+star(406,83,.7)+star(130,30,.55)+motif+'<path fill="'+ink+'" d="M0 111Q90 159 188 154Q253 180 404 140Q494 120 540 138V192H0Z"/><path fill="none" stroke="#ffe1a0" opacity=".55" d="M0 137Q163 196 365 158T540 152M0 146Q140 208 403 159T540 169"/></svg>'
 }
-const reels={"N01": "1151470630978769", "N19": "1191373443472421", "N15": "1233325389344150", "N17": "1440933241453356", "N20": "1493626527175325", "N22": "1526204636278653", "N14": "1533722815614100", "N02": "1652525906677526", "N21": "1758009775757555", "N08": "1784910902607714", "N04": "1856136518863728", "N23": "2285384425360876", "N12": "2403567707150647", "N13": "29746488868369596", "N06": "3150076615324629", "N03": "3399877330208582", "N16": "3551052641741761", "T15": "1216168164499299", "T04": "1477362581274193", "T17": "1487740056800100", "T01": "1494838362823479", "T08": "1568381601981414", "T11": "1674041894189790", "T14": "1704007694560727", "T02": "1706676214180994", "T12": "1729918022111328", "T16": "1732670771691628", "T07": "1820881975849264", "T20": "1945003420197539", "T09": "2047925102570096", "T06": "2448052392396723", "T18": "29301047276264820", "T19": "30045678835027701", "T10": "3018033231901955", "T05": "4690689164585803", "T03": "4866096217041541"}; const photos=new Set(["N01", "N02", "N03", "N04", "N06", "N08", "N12", "N13", "N14", "N15", "N16", "N17", "N19", "N20", "N21", "N22", "N23", "T01", "T02", "T03", "T04", "T05", "T06", "T07", "T08", "T09", "T10", "T11", "T12", "T14", "T15", "T16", "T17", "T18", "T19", "T20"]);
+const reels={"N01": "1151470630978769", "N19": "1191373443472421", "N15": "1233325389344150", "N17": "1440933241453356", "N20": "1493626527175325", "N22": "1526204636278653", "N14": "1533722815614100", "N02": "1652525906677526", "N21": "1758009775757555", "N08": "1784910902607714", "N04": "1856136518863728", "N23": "2285384425360876", "N12": "2403567707150647", "N13": "29746488868369596", "N06": "3150076615324629", "N03": "3399877330208582", "N16": "3551052641741761", "T15": "1216168164499299", "T04": "1477362581274193", "T17": "1487740056800100", "T01": "1494838362823479", "T08": "1568381601981414", "T11": "1674041894189790", "T14": "1704007694560727", "T02": "1706676214180994", "T12": "1729918022111328", "T16": "1732670771691628", "T07": "1820881975849264", "T20": "1945003420197539", "T09": "2047925102570096", "T06": "2448052392396723", "T18": "29301047276264820", "T19": "30045678835027701", "T10": "3018033231901955", "T05": "4690689164585803", "T03": "4866096217041541", "T13": "1546816643978876", "N05": "1191203150439642"}; const photos=new Set(["N01", "N02", "N03", "N04", "N05", "N06", "N08", "N12", "N13", "N14", "N15", "N16", "N17", "N19", "N20", "N21", "N22", "N23", "T01", "T02", "T03", "T04", "T05", "T06", "T07", "T08", "T09", "T10", "T11", "T12", "T13", "T14", "T15", "T16", "T17", "T18", "T19", "T20"]);
 function mast(i){return '<div class="mast"><img alt="" src="banner'+i+'.webp"><img class="logo" alt="" src="portrait'+i+'.webp"></div>'}
 function cover(x){
  const ink=edu?(x.s?'#101d42':'#194632'):({'Ibong Adarna':'#12514c','Florante at Laura':'#653030','Noli Me Tangere':'#513958','El Filibusterismo':'#21344c'}[x.a]||'#075956');
  return photos.has(x.id)?'<img class="cover" alt="" src="'+x.id+'.webp">':'<div class="cover print" aria-hidden="true" style="--ink:'+ink+'">✦<br>'+esc(edu?labels[x.s]:x.a)+'<small>'+x.id+'</small></div>'
 }
-function picks(){return '<section class="picks"><h2>Subukang tuklasin</h2><div class="grid">'+(edu?['N06','T03','N17','T11']:['SCI7-01','AP8-01','MATH7-01','VE8-01']).map(id=>{const x=items.find(y=>y.id===id);return '<a class="card" href="#'+id+'">'+cover(x)+'<div class="tag">'+(reels[id]?'▶ ':'')+esc(x.g)+' · '+id+'</div><h3>'+esc(x.t)+'</h3></a>'}).join('')+'</div></section>'}
+function state9(x){return '<span class="state9'+(available(x)?' ready':'')+'">'+(available(x)?'▶ Video':edu&&x.s?'Reading guide':'Gabay')+'</span>'}
+function picks(){return '<section class="picks"><h2>Subukang tuklasin</h2><div class="grid">'+(edu?['N06','T03','N17','T11']:['SCI7-01','AP8-01','MATH7-01','VE8-01']).map(id=>{const x=items.find(y=>y.id===id);return '<a class="card" href="#'+id+'">'+cover(x)+state9(x)+'<div class="tag">'+esc(x.g)+' · '+id+'</div><h3>'+esc(x.t)+'</h3></a>'}).join('')+'</div></section>'}
 function start(){
  const desc=edu?['Saan nagmula ang mga kaugalian natin? Tuklasin ang kuwento sa likod ng mga ito.','Every story leaves a question. Explore choices, values and the way we see the world.']:['Pumili ng baitang at asignatura. Magsimula sa isang tanong na malapit sa buhay.','Mula sa Ibong Adarna hanggang El Filibusterismo, sundan ang mga tauhan at ang kanilang mga pasya.'];
- app.innerHTML=(edu?'':mast(2))+'<section class="lead"><div class="eyebrow">'+(edu?'Kultura at mga kuwento':esc(term()))+'</div><h1>'+(edu?'Pumili ng serye':'Ano ang pag-aaralan mo?')+'</h1></section><div class="choices">'+labels.map((name,i)=>'<a class="choice" href="#'+base[i]+'" '+(edu&&i?'lang="en"':'')+'>'+(edu?mast(i):art(i+2))+'<div class="inside"><div class="tag">'+(edu?(i?'English':'Filipino'):(i?'Grade 7–10':'Grade 7–8'))+' · '+sections(i).length+' '+(edu?(sections(i).length===1?'episode':'episodes'):i?'bahagi':'aralin')+'</div><h2>'+name+'</h2><p>'+desc[i]+'</p><strong>'+(edu&&i?'Browse episodes':i?'Pumili ng akda':'Tingnan ang mga '+(edu?'episode':'aralin'))+' <span>→</span></strong></div></a>').join('')+'</div><form id="search" class="tools heroform"><input name="q" type="search" aria-label="Maghanap sa lahat" placeholder="Maghanap sa lahat ng pamagat at paksa"><button>Maghanap</button></form><p class="muted">Piliin ang pamagat para sa mga tanong at materyal. May pindutang ▶ ang mga video na nakakonekta na.</p>'+picks();
+ app.innerHTML=(edu?'':mast(2))+'<section class="lead"><div class="eyebrow">'+(edu?'Kultura at mga kuwento':esc(term()))+'</div><h1>'+(edu?'Pumili ng serye':'Ano ang pag-aaralan mo?')+'</h1></section><div class="choices">'+labels.map((name,i)=>'<a class="choice" href="#'+base[i]+'" '+(edu&&i?'lang="en"':'')+'>'+(edu?mast(i):art(i+2))+'<div class="inside"><div class="tag">'+(edu?(i?'English':'Filipino'):(i?'Grade 7–10':'Grade 7–8'))+' · '+sections(i).length+' '+(edu?(sections(i).length===1?'episode':'episodes'):i?'bahagi':'aralin')+'</div><h2>'+name+'</h2><p>'+desc[i]+'</p><strong>'+(edu&&i?'Browse episodes':i?'Pumili ng akda':'Tingnan ang mga '+(edu?'episode':'aralin'))+' <span>→</span></strong></div></a>').join('')+'</div><form id="search" class="tools heroform"><input name="q" type="search" aria-label="Maghanap sa lahat" placeholder="Maghanap sa lahat ng pamagat at paksa"><button>Maghanap</button></form><p class="muted">Piliin ang Video para manood o ang Gabay para magbasa at magnilay.</p>'+picks();
  document.querySelector('#search').onsubmit=e=>{e.preventDefault();location.hash='all?'+new URLSearchParams(new FormData(e.target))}
 }
 function filterList(tag,params){
  const i=base.indexOf(tag),all=i<0,tales=edu&&i===1,set=all?items:sections(i),q=params.get('q')||'',g=params.get('g')||'',s=params.get('s')||'',unique=a=>Array.from(new Set(a)).sort(num),options=(a,v)=>unique(a).map(n=>'<option '+(v===n?'selected':'')+'>'+esc(n)+'</option>').join('');
- app.innerHTML='<a class="back" href="#home">← '+(tales?'Choose a series':'Simula')+'</a><section class="lead"><div class="eyebrow">'+(edu?'Education':esc(term()))+'</div><h1>'+(all?'Lahat ng materyal':labels[i])+'</h1></section><form id="filters" class="tools"><input type="search" aria-label="Search" name="q" value="'+esc(q)+'" placeholder="'+(tales?'Search episodes':'Hanapin ang pamagat o paksa')+'">'+(edu&&!all?'':'<select aria-label="Serye o baitang" name="g"><option value="">'+(edu?'Lahat ng serye':'Lahat ng baitang')+'</option>'+options(set.map(x=>x.g),g)+'</select>')+'<select aria-label="Topic" name="s"><option value="">'+(tales?'All topics':!edu&&i===1?'Lahat ng akda':'Lahat ng paksa')+'</option>'+options(set.filter(x=>!g||g===x.g).map(x=>x.a),s)+'</select><a href="#'+tag+'">Reset</a></form><div id="out"></div>';
+ app.innerHTML='<a class="back" href="#home">← '+(tales?'Choose a series':'Simula')+'</a><section class="lead"><div class="eyebrow">'+(edu?'Education':esc(term()))+'</div><h1>'+(all?'Lahat ng materyal':labels[i])+'</h1></section><form id="filters" class="tools"><input type="search" aria-label="Search" name="q" value="'+esc(q)+'" placeholder="'+(tales?'Search episodes':'Hanapin ang pamagat o paksa')+'">'+(edu&&!all?'':'<select aria-label="Serye o baitang" name="g"><option value="">'+(edu?'Lahat ng serye':'Lahat ng baitang')+'</option>'+options(set.map(x=>x.g),g)+'</select>')+'<select aria-label="Topic" name="s"><option value="">'+(tales?'All topics':!edu&&i===1?'Lahat ng akda':'Lahat ng paksa')+'</option>'+options(set.filter(x=>!g||g===x.g).map(x=>x.a),s)+'</select>'+(set.some(available)?'<label class="switch9"><input type="checkbox" name="video" '+(params.has('video')?'checked':'')+'>'+(tales?'Videos only':'Mga video lang')+'</label>':'')+'<a href="#'+tag+'">Reset</a></form><div id="out"></div>';
  const f=document.getElementById('filters'),out=document.getElementById('out');
  if(!edu&&i>=0){
  const field=i?'s':'g', keys=Array.from(new Set(set.map(x=>i?x.a:x.g)));
@@ -511,10 +807,10 @@ function filterList(tag,params){
  }
  function draw(pg){
   const v=new URLSearchParams(new FormData(f)),key=v.get('q').trim().toLowerCase(),group=v.get('g'),sub=v.get('s');
-  const list=set.filter(x=>(!group||x.g===group)&&(!sub||x.a===sub)&&[x.id,x.t,x.g,x.a].join(' ').toLowerCase().includes(key));
+  const list=set.filter(x=>(!v.has('video')||available(x))&&(!group||x.g===group)&&(!sub||x.a===sub)&&[x.id,x.t,x.g,x.a].join(' ').toLowerCase().includes(key));
   const pages=Math.max(1,Math.ceil(list.length/6));pg=Math.max(1,Math.min(pages,parseInt(pg)||1));v.set('p',pg);
   if(location.protocol!=='file:')history.replaceState(null,'','#'+tag+'?'+v);
-  out.innerHTML='<div class="muted" aria-live="polite">'+list.length+(tales?' results':' resulta')+' · '+pg+' / '+pages+'</div><div class="grid">'+list.slice((pg-1)*6,pg*6).map(x=>'<a class="card" href="#'+x.id+'">'+cover(x)+'<div class="tag">'+(reels[x.id]?'▶ ':'')+esc(x.g)+' · '+x.id+'</div><h3>'+esc(x.t)+'</h3><div class="btm">'+esc(x.a)+'<span>→</span></div></a>').join('')+'</div>'+(list.length?'':'<p>'+(tales?'No matches. Try another title.':'Walang tugma. Subukan ang ibang pamagat.')+'</p>')+'<div class="line">'+(pg>1?'<button data-step="-1">← '+(tales?'Previous':'Nakaraan')+'</button>':'<span></span>')+(pg<pages?'<button data-step="1">'+(tales?'Next':'Susunod')+' →</button>':'')+'</div>';
+  out.innerHTML='<div class="muted" aria-live="polite">'+list.length+(tales?' results':' resulta')+' · '+pg+' / '+pages+'</div><div class="grid">'+list.slice((pg-1)*6,pg*6).map(x=>'<a class="card" href="#'+x.id+'">'+cover(x)+state9(x)+'<div class="tag">'+esc(x.g)+' · '+x.id+'</div><h3>'+esc(x.t)+'</h3><div class="btm">'+esc(x.a)+'<span>→</span></div></a>').join('')+'</div>'+(list.length?'':'<p>'+(tales?'No matches. Try another title.':'Walang tugma. Subukan ang ibang pamagat.')+'</p>')+'<div class="line">'+(pg>1?'<button data-step="-1">← '+(tales?'Previous':'Nakaraan')+'</button>':'<span></span>')+(pg<pages?'<button data-step="1">'+(tales?'Next':'Susunod')+' →</button>':'')+'</div>';
   out.querySelectorAll('button').forEach(b=>b.onclick=()=>{draw(pg+Number(b.dataset.step));f.scrollIntoView()});
  }
  f.onsubmit=e=>{e.preventDefault();draw(1)};f.oninput=e=>{if(e.target.name==='g')f.elements.s.innerHTML='<option value="">Lahat</option>'+options(set.filter(x=>!e.target.value||x.g===e.target.value).map(x=>x.a),'');draw(1)};draw(params.get('p'))
@@ -524,39 +820,95 @@ function embed(u){
  const id=v.hostname==='youtu.be'?v.pathname.slice(1):/(^|\.)youtube\.com$/.test(v.hostname)?v.searchParams.get('v')||v.pathname.split('/').pop():'';
  return /^[\w-]{11}$/.test(id)?'https://www.youtube-nocookie.com/embed/'+id:''}catch{return ''}
 }
-function episode(x){
- const l=links[x.id]||{},source=embed(l.video||(reels[x.id]?'https://www.facebook.com/reel/'+reels[x.id]+'/':'')),en=edu&&x.s===1,tr=(a,b)=>en?b:a,seq=items.filter(y=>y.s===x.s&&x.g===y.g&&(edu||x.a===y.a)),at=seq.indexOf(x),end=(y,t)=>y?'<a href="#'+y.id+'">'+t+'</a>':'<span></span>',form=(k,label)=>url((settings[k]||'').replace('{episode}',encodeURIComponent(x.id+' | '+x.g+' • '+x.a+' • '+x.t)),label),fold=(a,b)=>'<details><summary>'+a+'</summary><section>'+b+'</section></details>';
- const practice=edu?(x.s?'Which point of view could change your answer? Give one reason.':'Paano maaaring magkaiba ang pananaw ng dalawang pamilya o komunidad? Ipaliwanag nang may paggalang.'):x.s?'Piliin ang isang linya o pangyayari na sumusuporta sa sagot mo. Iugnay ito sa layunin o suliranin ng isang tauhan.':'Ipaliwanag ang sagot gamit ang isang halimbawa. Ano ang magbabago kung papalitan ang isang kondisyon?';
- const report=form('review',tr('Magpadala ng puna','Send feedback'))+form('upload',tr('Maglakip ng screenshot','Attach screenshot')),flash=form('flash',tr('Humiling ng kopya','Request a copy'));
- const question=x.q||tr('Aling pasya o pangyayari ang mahalaga sa bahaging ito? Pumili ng isang detalye sa teksto upang ipaliwanag ang sagot.','What choice matters most here? Give one detail to explain your answer.');
- const series=base[x.s]+(edu?'':'?g='+encodeURIComponent(x.g)+'&s='+encodeURIComponent(x.a));
- const returnTo=lastList||series;
- const nav='<nav class="watchnav"><a href="#'+esc(returnTo)+'">← '+tr('Bumalik','Back')+'</a><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 11 12 1l11 10h-3v11h-6v-7h-4v7H4V11Z"/></svg>'+tr('Simula','Home')+'</a></nav>';
- const pager='<div class="line bottom">'+end(seq[at-1],tr('← Nakaraan','← Previous'))+end(seq[at+1],tr('Susunod →','Next →'))+'</div>';
- const info=x.d||('Sa bahaging ito ng '+x.a+', iugnay ang pamagat na “'+x.t.replace(/^\d+\. /,'')+'” sa mga detalye ng akda. Maghanap ng sipi na susuporta sa iyong pagbasa.');
- app.innerHTML=nav+'<article class="watch"><div class="stage"><div class="screen">'+(source?'':cover(x))+'</div></div>'+(source?'<div class="notice" id="instructions" aria-live="polite"></div>':'<div class="notice">'+tr('Wala pang nakakonektang video sa pahinang ito. Maaari nang gamitin ang mga tanong sa ibaba.','No video is linked to this page yet. The discussion questions are ready to use.')+'</div>')+'<div class="lead"><div class="eyebrow">'+esc(x.g)+' · '+esc(x.a)+' · '+x.id+'</div><h1>'+esc(x.t)+'</h1><p>'+esc(info)+'</p></div>'+pager+'<section class="panel"><h2>'+tr('Pag-isipan','Think about it')+'</h2><p>'+esc(question)+'</p>'+fold(tr('Gabay sa talakayan','Discussion guide'),practice)+'</section>' +'<div class="tools">'+url(l.drive,'Google Drive')+flash+'</div>'+fold(tr('Mga paraan ng pag-access','Ways to access'),'<p>'+tr('Portal • Pindutin ang ▶ sa mismong video.','Portal • Press ▶ on the video.')+'</p><p>Google Drive • '+(l.drive?'↑':tr('Wala pang link.','Link pending.'))+'</p><p>Flash drive • '+(flash?'↑':tr('Ibigay sa guro ang code ng materyal para magtanong tungkol sa offline na kopya.','Ask your teacher about an offline copy using this code.'))+' '+x.id+'</p>')+'<aside class="panel"><h2>'+tr('Mga materyal','Resources')+'</h2>'+(url(l.las,tr('Buksan ang LAS','Open activity sheet'))||'<p class="muted">Learning Activity Sheet · Coming soon</p>')+fold(tr('Subukan ang natutuhan · Opsiyonal','Optional exit check'),'<p>'+tr('Ano ang isang mahalagang ideya? Ipaliwanag ito gamit ang isang halimbawa.','What is one important idea? Explain it with an example.')+'</p><p>'+tr('Gaano kalinaw ang paliwanag? Nakatulong ba ito? Ano pa ang nais mong malinawan?','Was the explanation clear and helpful? What would you like clarified?')+'</p>'+(form('exit',tr('Buksan ang exit slip','Open exit slip'))||'<small>'+tr('Puwedeng sagutin sa papel. Walang ipinapadalang sagot.','You can answer on paper. No response is sent.')+'</small>'))+fold(tr('Puna at pagwawasto','Feedback and corrections'),'<p>'+tr('Bukas sa lahat. Sabihin ang eksaktong bahagi, oras o pahina, ang dahilan ng iyong puna at mungkahing pagwawasto. Huwag isama ang personal na impormasyon.','Anyone can flag a concern. Include the timestamp or page, why it matters and a suggested correction. Remove personal details.')+'</p>'+(report||tr('Ipaabot muna sa guro ang puna kasama ang code na ','Share your feedback with a teacher using code ')+x.id))+'</aside>'+pager+'</article>';
- if(source){
- function loadPlayer(){
- const screen=document.querySelector('.screen');
- screen.innerHTML='<iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="'+esc(x.t)+'" src="'+esc(source)+'"></iframe>';
- const help=document.getElementById('instructions');
- help.innerHTML='<strong>'+tr('Pindutin ang ▶ sa video para magsimula.','Tap ▶ on the video to start.')+'</strong><p>'+tr('Para sa tunog, pindutin ang speaker. Kung blangko ang video, subukang muli o buksan ang pahinang ito sa Safari o Chrome.','Tap the speaker for sound. If the video is blank, retry or open this page in Safari or Chrome.')+'</p><button id="retryPlayer">'+tr('I-load muli ang video','Reload video')+'</button>';
- document.getElementById('retryPlayer').onclick=loadPlayer;
- }
- loadPlayer();
- }
-
+const responder={
+ review:'https://docs.google.com/forms/d/e/1FAIpQLSd492HhHpV9LE8zMZquTiGh1U5QMvt_RURirEWAeKGHqWgY_w/viewform?usp=pp_url&entry.1302252920={episode}',
+ exit:'https://docs.google.com/forms/d/e/1FAIpQLSfXl23Y15GKnBJfMLK-Q7s4dlhKpHPO6dOr2xT_aexj-9JULg/viewform?usp=pp_url&entry.786989973={episode}'
+};
+const trackUrl='https://script.google.com/macros/s/AKfycbxvwt-cmvighpLBZYC_Iaktu_u4d0-xiHym-Fgd12etfEx71xjEFzBAPlDujPT3P8kE/exec',project=edu?'EDU':'LND';
+const seenHere=new Set();
+function recordOpen(code){
+ if(location.protocol!=='https:'||location.hostname!=='rbperez1701.github.io'||seenHere.has(code))return;
+ const k='opening:'+project+':'+code;seenHere.add(code);
+ try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch{}
+ fetch(trackUrl,{method:'POST',keepalive:true,body:new URLSearchParams({portal:project,code}),mode:'no-cors',credentials:'omit',referrerPolicy:'no-referrer'}).catch(()=>{seenHere.delete(code);try{sessionStorage.removeItem(k)}catch{}});
 }
+const available=x=>!!(reels[x.id]||embed(links[x.id]?.video));
+const retryIcon='<svg width="19" height="19" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg>';
+function citation(v){
+ return v.split(/(https?:\/\/[^\s]+)/g).map((a,i)=>{
+  if(!(i%2))return esc(a);
+  let u=a.replace(/[.,;]+$/,'');try{const hostname=new URL(u).hostname.replace(/^www\./,'');
+  if(!/(^|\.)(facebook\.com|fb\.com|youtube\.com|youtu\.be|instagram\.com)$/i.test(hostname))return '<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(hostname)+' ↗</a>'}catch{}return ''
+ }).join('')
+}
+function episode(x){
+ const l=links[x.id]||{},source=embed(l.video||(reels[x.id]?'https://www.facebook.com/reel/'+reels[x.id]+'/':'')),en=edu&&x.s===1,tr=(a,b)=>en?b:a,seq=items.filter(y=>y.s===x.s&&x.g===y.g&&(edu||x.a===y.a)),at=seq.indexOf(x);
+ const form=(k,label)=>url((settings[k]||responder[k]||'').replace('{episode}',encodeURIComponent([x.id,x.g,x.a,x.t].join(' | '))),label);
+ const series=base[x.s]+(edu?'':'?g='+encodeURIComponent(x.g)+'&s='+encodeURIComponent(x.a));
+ const nav='<nav class="watchnav"><a href="#'+esc(lastList||series)+'">← '+tr('Bumalik','Back')+'</a><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 11 12 1l11 10h-3v11h-6v-7H4V11Z"/></svg>'+tr('Simula','Home')+'</a></nav>';
+ const next=seq[at+1],previous=seq[at-1];
+ const res= x.refs.map(ref=>'<li>'+citation(ref)+'</li>').join('');
+ const access=[url(l.drive,'Google Drive'),form('flash',tr('Humiling ng kopya','Request a copy')),url(l.las,tr('Gawaing papel','Activity sheet'))].filter(Boolean);
+ const reload=tr('I-load muli ang video','Reload video');
+ const showCover=photos.has(x.id)||edu;
+ app.innerHTML=nav+'<article class="watch">'+
+ (source?'<div class="stage"><div class="screen"></div></div>':showCover?'<div class="still">'+cover(x)+'</div>':'')+
+ '<div class="byline"><span class="eyebrow">'+esc(x.g)+' · '+esc(x.a)+' · '+x.id+'</span>'+(source?'<button id="retryPlayer" title="'+reload+'" aria-label="'+reload+'">'+retryIcon+'</button>':'<small>'+tr('Gabay sa pagbasa','Reading guide')+'</small>')+'</div>'+
+ '<h1>'+esc(x.t)+'</h1><section class="intro9"><h2>'+tr('Panimula','Introduction')+'</h2>'+x.d.split(/\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')+'</section>'+
+ '<section class="reflection"><h2>'+tr('Pag-isipan','Reflect')+'</h2><ol><li>'+esc(x.q)+'</li><li>'+esc(x.q2)+'</li></ol></section>'+
+ '<section class="refs9"><h2>'+tr(edu||!x.s?'Mga Sanggunian':'Pangunahing akda','References')+'</h2><ol>'+res+'</ol></section>'+
+ '<div class="step9">'+(previous?'<a class="prev9" href="#'+previous.id+'">← '+tr('Nakaraan','Previous')+'</a>':'')+
+ (next?'<a class="next9" href="#'+next.id+'"><span><small>'+tr('Susunod','Up next')+' · '+next.id+' · '+(available(next)?'Video':tr('Gabay','Guide'))+'</small>'+esc(next.t)+'</span><b>→</b></a>':'<a class="next9" href="#'+series+'">'+tr('Balikan ang koleksiyon','Back to the collection')+' →</a>')+'</div>'+
+ '<div class="access9"><b>'+tr('Pag-access','Access')+'</b><span>'+tr('Portal','Portal')+' · '+x.id+'</span>'+access.join(' ')+(!settings.flash?'<span>'+tr('Para sa kopya sa flash drive, ibigay ang code na ito sa guro.','Ask your teacher about a flash drive copy using this code.')+'</span>':'')+'</div>'+
+ '<section class="feedback9"><h2>'+tr('Opsiyonal na puna','Optional feedback')+'</h2><p>'+tr('Walang kailangang pangalan o pag-sign in. Maaari kang lumaktaw.','No name or sign-in needed. You can skip this.')+'</p><div>'+form('exit',tr('Para sa mag-aaral','Learner feedback'))+form('review',tr('Pagsusuri ng guro','Teacher evaluation'))+'</div></section></article>';
+ if(source){
+  function loadPlayer(){document.querySelector('.screen').innerHTML='<iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="'+esc(x.t)+'" src="'+esc(source)+'"></iframe>'}
+  document.getElementById('retryPlayer').onclick=loadPlayer;loadPlayer()
+ }
+}
+function rowsCSV(text){
+ const rows=[];let row=[],s='',quoted=false; text=text.replace(/^\uFEFF/,'');
+ for(let i=0;i<text.length;i++){let c=text[i];if(c==='"'){if(quoted&&text[i+1]==='"'){s+='"';i++}else quoted=!quoted}
+ else if(!quoted&&c===','){row.push(s);s=''}
+ else if(!quoted&&(c==='\r'||c==='\n')){if(c==='\r'&&text[i+1]==='\n')i++;row.push(s);if(row.some(Boolean))rows.push(row);row=[];s=''}
+ else s+=c}
+ if(quoted)throw Error('CSV');if(s||row.length)rows.push(row.concat(s));return rows
+}
+function summarize(texts){
+ const entries=new Map(items.map(x=>[x.id,{x,n:0,m:0,sum:0,teachers:0,kinds:new Map()}]));let skipped=0;
+ for(const text of texts){
+ const [headers,...rows]=rowsCSV(text);if(!headers)throw Error('Missing header');
+ const find=k=>headers.findIndex(s=>s.trim().startsWith(k)),code=find('Code at pamagat'),r=find('Linaw ng paliwanag'),cat=find('Pangunahing paksa');
+ if(code<0||(r<0&&cat<0))throw Error('Unknown file');
+ for(const row of rows){const id=(row[code]||'').split(/[\s|]+/)[0].toUpperCase(),o=entries.get(id);if(!o){skipped++;continue}
+ if(r>=0){o.n++;const score=(row[r]||'').match(/^([1-4])(?:\s|$)/);if(score){o.m++;o.sum+=Number(score[1])}}
+ else {o.teachers++;const value=row[cat]||'';const k=['Katumpakan ng nilalaman','Konteksto o kultura','Wika o pagbigkas','Kaangkupan sa baitang','Teknikal na problema','Pangkalahatang puna o papuri'].includes(value)?value:'Walang kategorya';o.kinds.set(k,1+(o.kinds.get(k)||0))}
+ }}
+ return {skipped,list:[...entries.values()].filter(o=>o.n+o.teachers>0)}
+}
+function analysisPage(){
+ app.innerHTML='<a class="back" href="#home">← Simula</a><section class="lead narrow"><div class="eyebrow">Para sa guro</div><h1>Buod ng puna</h1><p>Pumili ng CSV mula sa mga tugon sa Google Forms. Maaaring sabay na piliin ang tig-isang file para sa mga mag-aaral at guro. Kung ZIP ang na-download, i-extract muna ang CSV.</p><p>Sa browser na ito lang babasahin ang file. Walang ipinapadalang sagot sa portal. Hindi ipinapakita ang mga komento o pangalan.</p><label class="btn">Piliin ang CSV <input id="csv9" type="file" accept=".csv,text/csv" multiple style="display:block;width:100%;max-width:75vw"></label><p class="muted">Isang hanay ang katumbas ng isang tugon. Maaaring higit sa isa ang tugon ng isang tao. Huwag pagsamahin ang mga file na may magkaparehong tugon.</p></section><div id="sum9" aria-live="polite"></div>';
+ const input=document.getElementById('csv9'),out=document.getElementById('sum9');
+ input.onchange=async()=>{out.innerHTML='';try{
+ const files=Array.from(input.files);if(!files.length)return;if(files.length>2||files.some(f=>f.size>10000000))throw Error();
+ const {list,skipped}=summarize(await Promise.all(files.map(f=>f.text())));
+ const total=k=>list.reduce((a,o)=>a+o[k],0),avg=(s,n)=>n?(s/n).toFixed(2)+' / 4':'—';
+ out.innerHTML='<h2>'+total('n')+' tugon ng mag-aaral · '+total('teachers')+' puna ng guro</h2><p>Karaniwang marka sa linaw: '+avg(total('sum'),total('m'))+' ('+total('m')+' rating). Mga tugong hindi tumugma sa portal na ito: '+skipped+'.</p>'+list.map(o=>'<section class="panel" style="margin:12px 0"><h3>'+o.x.id+' · '+esc(o.x.t)+'</h3><p>Mag-aaral: '+o.n+' · Linaw: '+avg(o.sum,o.m)+' ('+o.m+' rating) · Guro: '+o.teachers+'</p>'+[...o.kinds].map(([k,n])=>'<p>'+esc(k)+' · '+n+'</p>').join('')+'</section>').join('')+'<button id="clear9">Alisin ang buod</button>';
+ document.getElementById('clear9').onclick=()=>{input.value='';out.innerHTML=''}
+ }catch{out.textContent='Pumili ng isa o dalawang CSV mula sa mga form ng portal, hanggang 10 MB bawat isa.'}}
+}
+
 let lastList='',scrollYBefore=0;
 function route(){
  const [key,p]=location.hash.slice(1).split('?'),x=items.find(v=>v.id===key),i=base.indexOf(key);
+ if(key!=='analysis'){recordOpen('VISIT');if(x)recordOpen(x.id)}
  document.body.classList.toggle('viewer',!!x);
  const restore=!x&&lastList===location.hash.slice(1)?scrollYBefore:0;
  if(!x){lastList='';scrollYBefore=0}
  document.body.classList.toggle('tales',edu&&(i===1||x?.s===1));document.documentElement.lang=document.body.classList.contains('tales')?'en':'fil';
  document.title=(x?x.t+' · ':i!==-1?labels[i]+' · ':'')+brand;
- if(x)episode(x);else if(key==='all'||i>=0)filterList(key,new URLSearchParams(p));else if(key==='help'){
- app.innerHTML='<section class="lead narrow"><div class="eyebrow">Gabay sa paggamit</div><h1>Para sa mag-aaral at guro</h1><p>'+(edu?'Suriin ang mga kaugalian ayon sa konteksto ng komunidad. Ihambing ang mga pananaw sa isang kuwento at gumamit ng ebidensiya sa pagpapaliwanag ng sariling pasya.':'Pumili ng asignatura o akda. Magsimula sa gabay na tanong at itala ang ebidensiyang sumusuporta sa iyong sagot.')+'</p><ol><li>Buksan ang pamagat. Ang link sa address bar ay maaaring ibahagi sa kaklase.</li><li>Sa pagbukas ng episode, pindutin ang ▶ sa mismong video. Maaaring may sariling mga link ang player. Maaaring gumamit ng Google Drive o magtanong sa guro tungkol sa flash drive.</li><li>Piliin ang Subukan ang natutuhan para sa opsiyonal na pagtataya. Walang kailangang pangalan. Sa klase, maaari ring gumamit ng sangkapat na papel at ihulog sa kahon ng puna.</li><li>Para sa pagwawasto, isama ang episode code, bahagi at dahilan ng puna. Takpan ang pangalan, mukha at detalye ng mag-aaral sa anumang screenshot.</li></ol><a class="btn" href="#home">Bumalik sa simula</a></section>'
+ if(x)episode(x);else if(key==='analysis')analysisPage();else if(key==='all'||i>=0)filterList(key,new URLSearchParams(p));else if(key==='help'){
+ app.innerHTML='<section class="lead narrow"><div class="eyebrow">Gabay sa paggamit</div><h1>Para sa mag-aaral at guro</h1><p>'+(edu?'Suriin ang mga kaugalian ayon sa konteksto ng komunidad. Ihambing ang mga pananaw sa isang kuwento at gumamit ng ebidensiya sa pagpapaliwanag ng sariling pasya.':'Pumili ng asignatura o akda. Magsimula sa gabay na tanong at itala ang ebidensiyang sumusuporta sa iyong sagot.')+'</p><ol><li>Hanapin ang pamagat o code. Piliin ang “Mga video lang” upang makita ang may nakakonektang video.</li><li>Ang mga tanong sa Pag-isipan ay para sa sariling pagninilay. Hindi kailangang magsumite ng sagot.</li><li>Ang pindutang ↻ ay para i-load muli ang video. Maaaring may sariling mga link ang player.</li><li>Opsiyonal ang puna ng mga mag-aaral at guro. Huwag magsama ng personal na impormasyon.</li></ol><h2>Paano binibilang ang pagbisita?</h2><p>Isang bilang bawat portal at bawat materyal sa isang tab. Buwan, portal, code at kabuuang bilang lang ang itinatala ng counter. Ang pagbukas ay hindi katumbas ng bilang ng mga mag-aaral o ng mga natapos na video. Ang video at form ay pinatatakbo ng kani-kanilang provider.</p><a class="btn" href="#home">Bumalik sa simula</a></section>'
  }else start();
  window.scrollTo(0,restore)
 }
