@@ -71,9 +71,19 @@ body:has(.expanded){overflow:hidden}
 .stepbar{max-width:500px;margin:0 auto 14px}
 .stepbar a,.stepbar button{min-height:40px;min-width:76px}
 @media(max-width:370px){.stepbar button svg{display:none}}
+@media screen{
+.watch .stage{margin-bottom:7px}
+.edu .watch .wideBox:not(.expanded) .stage .screen{width:min(calc(92vw - 22px),37vh);width:min(calc(92vw - 22px),37svh,max(105px,calc(56.25svh - 100px)))}
+.watch .stepbar{max-width:420px;grid-template-columns:1fr 1.14fr 1fr;gap:6px;position:sticky;bottom:env(safe-area-inset-bottom,0px);z-index:4;background:#fffdf7;border:1px solid #c8b891;border-radius:15px;padding:5px;box-shadow:0 3px 10px #162c2720}
+.watch .stepbar :is(a,button){width:100%;min-width:0;padding:5px 1px;min-height:42px;font-size:clamp(11px,3.5vw,14px)}
+.watch .stepbar #wide{background:var(--deep);color:white}
+.watch .stepbar button:disabled{background:#ebe8df;color:#605f58;cursor:default}
+.watch .expanded .leaveWide{background:#102e2c;border:2px solid #ffefbf;min-height:44px;padding:8px 14px;right:max(12px,env(safe-area-inset-right));z-index:10}
+body:has(.expanded) .stepbar{visibility:hidden}
+}
 </style></head>
 <body class="edu"><header><a href="#home" aria-label="Ugat at Tanong"><img class="art12" src="ugat-tanong.webp" alt="" width="1512" height="504" fetchpriority="high"><span>Ugat <em>at</em> Tanong</span><span class="motto12">Kultura · Kuwento · Pagninilay</span></a><nav><a href="#home">Simula</a><a href="#all">Lahat</a><a href="#help">Gabay</a></nav></header>
-<main id="app" tabindex="-1"></main><footer><span>Application Project in Education<small style="display:block;font:400 11px/1.6 system-ui,sans-serif;margin-top:3px">© Renante B. Perez</small></span><span class="link9"><a href="#help">Gabay at Privacy</a><a href="#analysis">Para sa Guro</a></span></footer>
+<main id="app" tabindex="-1"></main><footer><span>Application Project in Education<small style="display:block;font:400 11px/1.6 system-ui,sans-serif;margin-top:3px">© Renante B. Perez</small></span><span class="link9"><a href="#help">Gabay at Privacy</a><a href="#analysis">Para sa mga Guro</a></span></footer>
 <script src="settings.js"></script>
 <script>
 const items=[
@@ -826,23 +836,24 @@ function cover(x){
  const ink=edu?(x.s?'#101d42':'#194632'):({'Ibong Adarna':'#12514c','Florante at Laura':'#653030','Noli Me Tangere':'#513958','El Filibusterismo':'#21344c'}[x.a]||'#075956');
  return photos.has(x.id)?'<img class="cover" alt="" src="'+x.id+'.webp">':'<div class="cover print" aria-hidden="true" style="--ink:'+ink+'">✦<br>'+esc(edu?labels[x.s]:x.a)+'<small>'+x.id+'</small></div>'
 }
-function state9(x){return '<span class="state9'+(available(x)?' ready':'')+'">'+(available(x)?'▶ Video':edu&&x.s?'Reading guide':'Gabay')+'</span>'}
+function state9(x){return '<span class="state9'+(available(x)?' ready':'')+'">'+(available(x)?'▶ Video':edu&&x.s?'Reading Guide':'Gabay')+'</span>'}
 function picks(){return '<section class="picks"><h2>Subukang Tuklasin</h2><div class="grid">'+(edu?['N06','T03','N17','T11']:['SCI7-01','AP8-01','MATH7-01','VE8-01']).map(id=>{const x=items.find(y=>y.id===id);return '<a class="card" href="#'+id+'">'+cover(x)+state9(x)+'<div class="tag">'+esc(x.g)+' · '+id+'</div><h3>'+esc(x.t)+'</h3></a>'}).join('')+'</div></section>'}
 function start(){
  const desc=edu?['Saan nagmula ang mga kaugalian natin? Tuklasin ang kuwento sa likod ng mga ito.','Every story leaves a question. Explore choices, values and the way we see the world.']:['Pumili ng baitang at asignatura. Magsimula sa isang tanong na malapit sa buhay.','Mula sa Ibong Adarna hanggang El Filibusterismo, sundan ang mga tauhan at ang kanilang mga pasya.'];
- app.innerHTML=(edu?'':mast(2))+'<section class="welcome12"><h1>'+(edu?'Pumili ng Serye':'Ano ang pag-aaralan mo?')+'</h1></section><div class="choices">'+labels.map((name,i)=>'<a class="choice" href="#'+base[i]+'" '+(edu&&i?'lang="en"':'')+'>'+(edu?mast(i):art(i+2))+'<div class="inside"><div class="tag">'+(edu?(i?'English':'Filipino'):(i?'Grade 7–10':'Grade 7–8'))+' · '+sections(i).length+' '+(edu?(sections(i).length===1?'episode':'episodes'):i?'bahagi':'aralin')+'</div><h2>'+name+'</h2><p>'+desc[i]+'</p><strong>'+(edu&&i?'Browse Episodes':i?'Pumili ng akda':'Tingnan ang mga '+(edu?'Episode':'aralin'))+' <span>→</span></strong></div></a>').join('')+'</div><form id="search" class="tools heroform"><input name="q" type="search" aria-label="Maghanap sa lahat" placeholder="Pamagat o Paksa"><button>Maghanap</button></form><p class="muted">Piliin ang Video para manood o ang Gabay para magbasa at magnilay.</p>'+picks();
+ app.innerHTML=(edu?'':mast(2))+'<section class="welcome12"><h1>'+(edu?'Pumili ng Serye':'Ano ang pag-aaralan mo?')+'</h1></section><div class="choices">'+labels.map((name,i)=>'<a class="choice" href="#'+base[i]+'" '+(edu&&i?'lang="en"':'')+'>'+(edu?mast(i):art(i+2))+'<div class="inside"><div class="tag">'+(edu?(i?'English':'Filipino'):(i?'Grade 7–10':'Grade 7–8'))+' · '+sections(i).length+' '+(edu?(sections(i).length===1?'episode':'episodes'):i?'bahagi':'aralin')+'</div><h2>'+name+'</h2><p>'+desc[i]+'</p><strong>'+(edu&&i?'Browse Episodes':i?'Pumili ng Akda':'Tingnan ang mga '+(edu?'Episode':'aralin'))+' <span>→</span></strong></div></a>').join('')+'</div><form id="search" class="tools heroform"><input name="q" type="search" aria-label="Maghanap sa lahat" placeholder="Pamagat o Paksa"><button>Maghanap</button></form><p class="muted">Piliin ang Video para manood o ang Gabay para magbasa at magnilay.</p>'+picks();
  document.querySelector('#search').onsubmit=e=>{e.preventDefault();location.hash='all?'+new URLSearchParams(new FormData(e.target))}
 }
 function filterList(tag,params){
  const i=base.indexOf(tag),all=i<0,tales=edu&&i===1,set=all?items:sections(i),q=params.get('q')||'',g=params.get('g')||'',s=params.get('s')||'',unique=a=>Array.from(new Set(a)).sort(num),options=(a,v)=>unique(a).map(n=>'<option '+(v===n?'selected':'')+'>'+esc(n)+'</option>').join('');
- app.innerHTML='<a class="back" href="#home">← '+(tales?'Choose a series':'Simula')+'</a><section class="lead"><div class="eyebrow">'+(edu?'Education':esc(term()))+'</div><h1>'+(all?'Lahat ng materyal':labels[i])+'</h1>'+(edu&&!all?'<p class="intro10">'+(tales?'If every plank of a ship is replaced, is it still the same ship? Tales That Ask brings short stories and thought experiments to life, inviting you to explore identity, choices, and what matters to us.':'Bakit tayo nagsasabi ng “tabi-tabi po” kahit walang nakikita? Sa Nakagisnan, sinusuri natin ang mga kuwento sa likod ng mga paniniwala, kaugalian, at tradisyong Pilipino at kung paano nagbabago ang mga ito sa paglipas ng panahon.')+'</p>':'')+(tales?'<button id="seePromo" type="button" aria-expanded="false" aria-controls="promoBox">▶ Welcome to Tales That Ask</button><div id="promoBox" hidden></div>':'')+'</section><form id="filters" class="tools"><input type="search" aria-label="Search" name="q" value="'+esc(q)+'" placeholder="'+(tales?'Search episodes':'Hanapin ang pamagat o paksa')+'">'+(edu&&!all?'':'<select aria-label="Serye o baitang" name="g"><option value="">'+(edu?'Lahat ng serye':'Lahat ng baitang')+'</option>'+options(set.map(x=>x.g),g)+'</select>')+'<select aria-label="Topic" name="s"><option value="">'+(tales?'All topics':!edu&&i===1?'Lahat ng akda':'Lahat ng paksa')+'</option>'+options(set.filter(x=>!g||g===x.g).map(x=>x.a),s)+'</select><label class="order11">'+(tales?'Sort':'Ayos')+'<select name="order"><option value="">'+(tales?'Episode order':'Ayon sa episode')+'</option><option value="new">'+(tales?'Newest video first':'Pinakabago muna')+'</option><option value="old">'+(tales?'Oldest video first':'Pinakaluma muna')+'</option></select></label><a href="#'+tag+'">Reset</a></form><div id="out"></div>';
+ app.innerHTML='<a class="back" href="#home">← '+(tales?'Choose a Series':'Simula')+'</a><section class="lead"><div class="eyebrow">'+(edu?'Education':esc(term()))+'</div><h1>'+(all?'Lahat ng Materyal':labels[i])+'</h1>'+(edu&&!all?'<p class="intro10">'+(tales?'If every plank of a ship is replaced, is it still the same ship? Tales That Ask brings short stories and thought experiments to life, inviting you to explore identity, choices, and what matters to us.':'Bakit tayo nagsasabi ng “tabi-tabi po” kahit walang nakikita? Sa Nakagisnan, sinusuri natin ang mga kuwento sa likod ng mga paniniwala, kaugalian, at tradisyong Pilipino at kung paano nagbabago ang mga ito sa paglipas ng panahon.')+'</p>':'')+(tales?'<button id="seePromo" type="button" aria-expanded="false" aria-controls="promoBox">▶ Welcome to Tales That Ask</button><div id="promoBox" class="watch" hidden></div>':'')+'</section><form id="filters" class="tools"><input type="search" aria-label="Search" name="q" value="'+esc(q)+'" placeholder="'+(tales?'Search Episodes':'Hanapin ang Pamagat o Paksa')+'">'+(edu&&!all?'':'<select aria-label="Serye o baitang" name="g"><option value="">'+(edu?'Lahat ng Serye':'Lahat ng Baitang')+'</option>'+options(set.map(x=>x.g),g)+'</select>')+'<select aria-label="Topic" name="s"><option value="">'+(tales?'All Topics':!edu&&i===1?'Lahat ng Akda':'Lahat ng Paksa')+'</option>'+options(set.filter(x=>!g||g===x.g).map(x=>x.a),s)+'</select><label class="order11">'+(tales?'Sort':'Ayos')+'<select name="order"><option value="">'+(tales?'Episode Order':'Ayon sa Episode')+'</option><option value="new">'+(tales?'Newest Video First':'Pinakabago Muna')+'</option><option value="old">'+(tales?'Oldest Video First':'Pinakaluma Muna')+'</option></select></label><a href="#'+tag+'">Reset</a></form><div id="out"></div>';
  if(tales){
  const toggle=document.getElementById('seePromo'),panel=document.getElementById('promoBox');
  toggle.onclick=()=>{
  panel.hidden=!panel.hidden;
  toggle.setAttribute('aria-expanded',String(!panel.hidden));
- toggle.textContent=panel.hidden?'▶ Welcome to Tales That Ask':'Close preview';
- panel.innerHTML=panel.hidden?'':'<div class="stage" style="max-width:330px;margin:14px auto"><div class="screen"><iframe title="Welcome to Tales That Ask" allow="fullscreen; picture-in-picture" allowfullscreen src="'+esc(embed('https://www.facebook.com/reel/1764470075384522/'))+'"></iframe></div></div>';
+ toggle.textContent=panel.hidden?'▶ Welcome to Tales That Ask':'Close Preview';
+ panel.innerHTML=panel.hidden?'':'<div class="wideBox"><div class="stage"><div class="screen"><iframe title="Welcome to Tales That Ask" allow="fullscreen; picture-in-picture" allowfullscreen src="'+esc(embed('https://www.facebook.com/reel/1764470075384522/'))+'"></iframe></div></div><button type="button" class="leaveWide"><span aria-hidden="true">✕</span>Close</button></div><nav class="stepbar" aria-label="Episodes"><button disabled>Previous</button><button type="button" id="wide">Full Screen</button><a href="#T01">Next</a></nav>';
+ if(!panel.hidden)bindPlayer();
  };
  }
  const f=document.getElementById('filters'),out=document.getElementById('out');
@@ -895,26 +906,7 @@ function citation(v){
   if(!/(^|\.)(facebook\.com|fb\.com|youtube\.com|youtu\.be|instagram\.com)$/i.test(hostname))return '<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(hostname)+' ↗</a>'}catch{}return ''
  }).join('')
 }
-function episode(x){
- const l=links[x.id]||{},source=embed(l.video||(reels[x.id]?'https://www.facebook.com/reel/'+reels[x.id]+'/':'')),en=edu&&x.s===1,tr=(a,b)=>en?b:a,seq=items.filter(y=>y.s===x.s&&x.g===y.g&&(edu||x.a===y.a)),at=seq.indexOf(x);
- const form=(k,label)=>url((settings[k]||responder[k]||'').replace('{episode}',encodeURIComponent([x.id,x.g,x.a,x.t].join(' | '))),label);
- const series=base[x.s]+(edu?'':'?g='+encodeURIComponent(x.g)+'&s='+encodeURIComponent(x.a));
- const nav='<nav class="watchnav"><a href="#'+esc(lastList||series)+'">← '+tr('Bumalik','Back')+'</a><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 11 12 1l11 10h-3v11h-6v-7H4V11Z"/></svg>'+tr('Simula','Home')+'</a></nav>';
- const step=(v,label)=>v?'<a href="#'+v.id+'">'+label+'</a>':'<span></span>';
- const controls='<nav class="stepbar" aria-label="'+tr('Mga Episode','Episodes')+'">'+step(seq[at-1],tr('Nakaraan','Previous'))+(source?'<button type="button" id="wide">Full screen</button>':'<span></span>')+step(seq[at+1],tr('Susunod','Next'))+'</nav>';
- const res= x.refs.map(ref=>'<li>'+citation(ref)+'</li>').join('');
- const access=[url(l.drive,'Google Drive'),form('flash',tr('Humiling ng kopya','Request a copy')),url(l.las,tr('Gawaing papel','Activity sheet'))].filter(Boolean);
- const reload=tr('I-load muli ang video','Reload video');
- const showCover=photos.has(x.id)||edu;
- app.innerHTML=nav+'<article class="watch">'+
- (source?'<div class="wideBox"><div class="stage"><div class="screen"></div></div><button type="button" class="leaveWide">'+tr('Isara','Close')+'</button></div>':showCover?'<div class="still">'+cover(x)+'</div>':'')+controls+
- '<div class="byline"><span class="eyebrow">'+esc(x.g)+' · '+esc(x.a)+' · '+x.id+'</span>'+(source?'<button id="retryPlayer" title="'+reload+'" aria-label="'+reload+'">'+retryIcon+'</button>':'<small>'+tr('Gabay sa pagbasa','Reading guide')+'</small>')+'</div>'+
- '<h1>'+esc(x.t)+'</h1><section class="intro9"><h2>'+tr('Panimula','Introduction')+'</h2>'+x.d.split(/\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')+'</section>'+
- '<section class="reflection"><h2>'+tr('Pag-isipan','Reflect')+'</h2><ol><li>'+esc(x.q)+'</li><li>'+esc(x.q2)+'</li></ol></section>'+
- '<section class="refs9"><h2>'+tr(edu||!x.s?'Mga Sanggunian':'Pangunahing akda','References')+'</h2><ol>'+res+'</ol></section>'+
- '<div class="access9"><b>'+tr('Pag-access','Access')+'</b><span>'+tr('Portal','Portal')+' · '+x.id+'</span>'+access.join(' ')+(!settings.flash?'<span>'+tr('Humiling sa guro ng kopya sa flash drive ng <strong>'+esc(x.t)+'</strong>.','Ask your teacher for a flash drive copy of <strong>'+esc(x.t)+'</strong>.')+'</span>':'')+'</div>'+
- '<section class="feedback9"><h2>'+tr('Opsiyonal na Puna','Optional feedback')+'</h2><p>'+tr('Hindi kailangang mag-sign in. Kung mag-aaral ka, huwag isulat ang iyong pangalan. Kung guro ka, ilagay ang iyong pangalan at paaralan. Kumpidensiyal ang iyong sagot.','No sign-in needed. Learner feedback is anonymous. Confidential teacher evaluations require your name and school.')+'</p><div>'+form('exit',tr('Para sa Mag-aaral','Learner feedback'))+form('review',tr('Pagsusuri ng Guro','Teacher evaluation'))+'</div></section></article>';
- if(source){
+function bindPlayer(){
  const box=document.querySelector('.wideBox'),openWide=document.getElementById('wide'),closeWide=document.querySelector('.leaveWide');
  const restoreWide=()=>{box.classList.remove('expanded');if(box.isConnected)openWide.focus({preventScroll:true})};
  openWide.onclick=async()=>{
@@ -923,6 +915,28 @@ function episode(x){
   if(box.classList.contains('expanded'))closeWide.focus({preventScroll:true});
  };
  closeWide.onclick=()=>{if(document.fullscreenElement===box)document.exitFullscreen().catch(restoreWide);else restoreWide()};
+}
+function episode(x){
+ const l=links[x.id]||{},source=embed(l.video||(reels[x.id]?'https://www.facebook.com/reel/'+reels[x.id]+'/':'')),en=edu&&x.s===1,tr=(a,b)=>en?b:a,seq=items.filter(y=>y.s===x.s&&x.g===y.g&&(edu||x.a===y.a)),at=seq.indexOf(x);
+ const form=(k,label)=>url((settings[k]||responder[k]||'').replace('{episode}',encodeURIComponent([x.id,x.g,x.a,x.t].join(' | '))),label);
+ const series=base[x.s]+(edu?'':'?g='+encodeURIComponent(x.g)+'&s='+encodeURIComponent(x.a));
+ const nav='<nav class="watchnav"><a href="#'+esc(lastList||series)+'">← '+tr('Bumalik','Back')+'</a><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 11 12 1l11 10h-3v11h-6v-7H4V11Z"/></svg>'+tr('Simula','Home')+'</a></nav>';
+ const step=(v,label)=>v?'<a href="#'+v.id+'">'+label+'</a>':'<button type="button" disabled>'+label+'</button>';
+ const controls='<nav class="stepbar" aria-label="'+tr('Mga Episode','Episodes')+'">'+step(seq[at-1],tr('Nakaraan','Previous'))+(source?'<button type="button" id="wide">Full Screen</button>':'<span></span>')+step(seq[at+1],tr('Susunod','Next'))+'</nav>';
+ const res= x.refs.map(ref=>'<li>'+citation(ref)+'</li>').join('');
+ const access=[url(l.drive,'Google Drive'),form('flash',tr('Humiling ng Kopya','Request a Copy')),url(l.las,tr('Gawaing Papel','Activity Sheet'))].filter(Boolean);
+ const reload=tr('I-load Muli ang Video','Reload Video');
+ const showCover=photos.has(x.id)||edu;
+ app.innerHTML=nav+'<article class="watch">'+
+ (source?'<div class="wideBox"><div class="stage"><div class="screen"></div></div><button type="button" class="leaveWide"><span aria-hidden="true">✕</span>'+tr('Isara','Close')+'</button></div>':showCover?'<div class="still">'+cover(x)+'</div>':'')+controls+
+ '<div class="byline"><span class="eyebrow">'+esc(x.g)+' · '+esc(x.a)+' · '+x.id+'</span>'+(source?'<button id="retryPlayer" title="'+reload+'" aria-label="'+reload+'">'+retryIcon+'</button>':'<small>'+tr('Gabay sa Pagbasa','Reading Guide')+'</small>')+'</div>'+
+ '<h1>'+esc(x.t)+'</h1><section class="intro9"><h2>'+tr('Panimula','Introduction')+'</h2>'+x.d.split(/\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')+'</section>'+
+ '<section class="reflection"><h2>'+tr('Pag-isipan','Reflect')+'</h2><ol><li>'+esc(x.q)+'</li><li>'+esc(x.q2)+'</li></ol></section>'+
+ '<section class="refs9"><h2>'+tr(edu||!x.s?'Mga Sanggunian':'Pangunahing Akda','References')+'</h2><ol>'+res+'</ol></section>'+
+ '<div class="access9"><b>'+tr('Pag-access','Access')+'</b><span>'+tr('Portal','Portal')+' · '+x.id+'</span>'+access.join(' ')+(!settings.flash?'<span>'+tr('Humiling sa guro ng kopya sa flash drive ng <strong>'+esc(x.t)+'</strong>.','Ask your teacher for a flash drive copy of <strong>'+esc(x.t)+'</strong>.')+'</span>':'')+'</div>'+
+ '<section class="feedback9"><h2>'+tr('Opsiyonal na Puna','Optional Feedback')+'</h2><p>'+tr('Hindi kailangang mag-sign in. Kung mag-aaral ka, huwag isulat ang iyong pangalan. Kung guro ka, ilagay ang iyong pangalan at paaralan. Kumpidensiyal ang iyong sagot.','No sign-in needed. Learner feedback is anonymous. Confidential teacher evaluations require your name and school.')+'</p><div>'+form('exit',tr('Para sa Mag-aaral','Learner Feedback'))+form('review',tr('Pagsusuri ng Guro','Teacher Evaluation'))+'</div></section></article>';
+ if(source){
+ bindPlayer();
   function loadPlayer(){document.querySelector('.screen').innerHTML='<iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="'+esc(x.t)+'" src="'+esc(source)+'"></iframe>'}
   document.getElementById('retryPlayer').onclick=loadPlayer;loadPlayer()
  }
@@ -939,16 +953,16 @@ function summarize(texts){
  const entries=new Map(items.map(x=>[x.id,{x,n:0,m:0,sum:0,teachers:0,kinds:new Map()}]));let skipped=0;
  for(const text of texts){
  const [headers,...rows]=rowsCSV(text);if(!headers)throw Error('Missing header');
- const find=k=>headers.findIndex(s=>s.trim().startsWith(k)),code=find('Code at pamagat'),r=find('Linaw ng paliwanag'),cat=find('Pangunahing paksa');
+ const find=k=>headers.findIndex(s=>s.trim().startsWith(k)),code=find('Code at Pamagat'),r=find('Linaw ng Paliwanag'),cat=find('Pangunahing Paksa');
  if(code<0||(r<0&&cat<0))throw Error('Unknown file');
  for(const row of rows){const id=(row[code]||'').split(/[\s|]+/)[0].toUpperCase(),o=entries.get(id);if(!o){skipped++;continue}
  if(r>=0){o.n++;const score=(row[r]||'').match(/^([1-4])(?:\s|$)/);if(score){o.m++;o.sum+=Number(score[1])}}
- else {o.teachers++;const value=row[cat]||'';const k=['Katumpakan ng nilalaman','Konteksto o kultura','Wika o pagbigkas','Kaangkupan sa baitang','Teknikal na problema','Pangkalahatang puna o papuri'].includes(value)?value:'Walang kategorya';o.kinds.set(k,1+(o.kinds.get(k)||0))}
+ else {o.teachers++;const value=row[cat]||'';const k=['Katumpakan ng Nilalaman','Konteksto o Kultura','Wika o Pagbigkas','Kaangkupan sa Baitang','Teknikal na Problema','Pangkalahatang Puna o Papuri'].includes(value)?value:'Walang Kategorya';o.kinds.set(k,1+(o.kinds.get(k)||0))}
  }}
  return {skipped,list:[...entries.values()].filter(o=>o.n+o.teachers>0)}
 }
 function analysisPage(){
- app.innerHTML='<a class="back" href="#home">← Simula</a><section class="lead narrow"><div class="eyebrow">Para sa Guro</div><h1>Buod ng Puna</h1><p>I-download mula sa Google Forms ang mga tugon bilang CSV. Kung ZIP ang nakuha mo, buksan muna ito at kunin ang CSV sa loob.</p><p>Maaari kang pumili ng isang file o dalawa, tig-isa para sa mga mag-aaral at sa mga guro. Hanggang 10 MB ang bawat file.</p><h2>Pagkapribado ng mga Tugon</h2><p>Sa browser mo lang binabasa ang mga file. Walang tugong ipinapadala sa server ng portal. Bilang at karaniwang marka lamang ang makikita sa buod. Hindi ipinapakita ang mga pangalan, paaralan o komento.</p><label class="btn">Pumili ng CSV <input id="csv9" type="file" accept=".csv,text/csv" multiple style="display:block;width:100%;max-width:75vw"></label><p class="muted">Bawat pagsusumite ay binibilang na isang tugon. Maaaring sumagot nang higit sa isang beses ang isang tao. Iwasang piliin ang dalawang file na may parehong mga tugon upang hindi madoble ang bilang.</p></section><div id="sum9" aria-live="polite"></div>';
+ app.innerHTML='<a class="back" href="#home">← Simula</a><section class="lead narrow"><div class="eyebrow">Para sa mga Guro</div><h1>Buod ng Puna</h1><p>I-download mula sa Google Forms ang mga tugon bilang CSV. Kung ZIP ang nakuha mo, buksan muna ito at kunin ang CSV sa loob.</p><p>Maaari kang pumili ng isang file o dalawa, tig-isa para sa mga mag-aaral at sa mga guro. Hanggang 10 MB ang bawat file.</p><h2>Pagkapribado ng mga Tugon</h2><p>Sa browser mo lang binabasa ang mga file. Walang tugong ipinapadala sa server ng portal. Bilang at karaniwang marka lamang ang makikita sa buod. Hindi ipinapakita ang mga pangalan, paaralan o komento.</p><label class="btn">Pumili ng CSV <input id="csv9" type="file" accept=".csv,text/csv" multiple style="display:block;width:100%;max-width:75vw"></label><p class="muted">Bawat pagsusumite ay binibilang na isang tugon. Maaaring sumagot nang higit sa isang beses ang isang tao. Iwasang piliin ang dalawang file na may parehong mga tugon upang hindi madoble ang bilang.</p></section><div id="sum9" aria-live="polite"></div>';
  const input=document.getElementById('csv9'),out=document.getElementById('sum9');
  input.onchange=async()=>{out.innerHTML='';try{
  const files=Array.from(input.files);if(!files.length)return;if(files.length>2||files.some(f=>f.size>10000000))throw Error();
@@ -970,7 +984,7 @@ function route(){
  document.body.classList.toggle('tales',edu&&(i===1||x?.s===1));document.documentElement.lang=document.body.classList.contains('tales')?'en':'fil';
  document.title=(x?x.t+' · ':i!==-1?labels[i]+' · ':'')+brand;
  if(x)episode(x);else if(key==='analysis')analysisPage();else if(key==='all'||i>=0)filterList(key,new URLSearchParams(p));else if(key==='help'){
- app.innerHTML='<section class="lead narrow"><div class="eyebrow">Gabay at Privacy</div><h1>Para sa Mag-aaral at Guro</h1><h2>Paano Gamitin ang Portal</h2><ol><li>Pumili ng serye. Hanapin ang episode gamit ang pamagat, code o paksa.</li><li>Pindutin ang ▶ para manood. Kung hindi mag-load ang video, pindutin ang ↻. Ang mga episode na may tatak na Gabay o Reading guide ay maaari nang basahin kahit wala pang video.</li><li>Pindutin ang Full screen para palakihin ang video at Isara o Close para bumalik. Gamitin ang Nakaraan at Susunod, o Previous at Next, para lumipat ng episode.</li><li>Pag-isipan ang mga tanong pagkatapos manood o magbasa. Hindi kailangang isumite ang iyong sagot.</li></ol><h2>Puna ng Mag-aaral</h2><p>Boluntaryo ang pagsagot sa exit slip at wala itong marka. Huwag ilagay ang iyong pangalan, seksiyon, email address o iba pang personal na detalye. Gagamitin ang mga sagot upang mapahusay ang mga aralin.</p><h2>Pagsusuri ng Guro</h2><p>Kung magbibigay ka ng puna bilang guro, ilagay ang iyong pangalan at paaralan. Kumpidensiyal ang iyong sagot. Itatago ito ng tagapangasiwa sa Google Forms habang sinusuri ang aralin. Pagkatapos ng pagsusuri, aalisin ang iyong pangalan at ang pangalan ng iyong paaralan. Buod lamang ang ilalathala.</p><p>Huwag isama ang personal na impormasyon ng mga mag-aaral. Para makita, itama o ipabura ang iyong datos, piliin ang “Makipag-ugnayan sa may-ari ng form” sa ibaba ng Google Form.</p><h2>Pagbilang ng mga Pagbisita</h2><p>Sa bawat tab, isang beses lang binibilang ang pagbisita sa portal at ang pagbukas ng bawat episode. Buwan, pangalan ng portal, code at kabuuang bilang ang itinatala. Hindi nito sinusukat kung ilang tao ang nanood o kung ilan ang nakatapos ng video.</p><p>Ang mga video ay mula sa Facebook at ang mga form ay mula sa Google. May sariling patakaran sa privacy ang bawat serbisyo.</p><a class="btn" href="#home">Bumalik sa Simula</a></section>'
+ app.innerHTML='<section class="lead narrow"><div class="eyebrow">Gabay at Privacy</div><h1>Para sa mga Mag-aaral at Guro</h1><h2>Paano Gamitin ang Portal</h2><ol><li>Pumili ng serye. Hanapin ang episode gamit ang pamagat, code o paksa.</li><li>Pindutin ang ▶ para manood. Kung hindi mag-load ang video, pindutin ang ↻. Ang mga episode na may tatak na Gabay o Reading guide ay maaari nang basahin kahit wala pang video.</li><li>Pindutin ang Full screen para palakihin ang video at Isara o Close para bumalik. Gamitin ang Nakaraan at Susunod, o Previous at Next, para lumipat ng episode.</li><li>Pag-isipan ang mga tanong pagkatapos manood o magbasa. Hindi kailangang isumite ang iyong sagot.</li></ol><h2>Puna ng Mag-aaral</h2><p>Boluntaryo ang pagsagot sa exit slip at wala itong marka. Huwag ilagay ang iyong pangalan, seksiyon, email address o iba pang personal na detalye. Gagamitin ang mga sagot upang mapahusay ang mga aralin.</p><h2>Pagsusuri ng Guro</h2><p>Kung magbibigay ka ng puna bilang guro, ilagay ang iyong pangalan at paaralan. Kumpidensiyal ang iyong sagot. Itatago ito ng tagapangasiwa sa Google Forms habang sinusuri ang aralin. Pagkatapos ng pagsusuri, aalisin ang iyong pangalan at ang pangalan ng iyong paaralan. Buod lamang ang ilalathala.</p><p>Huwag isama ang personal na impormasyon ng mga mag-aaral. Para makita, itama o ipabura ang iyong datos, piliin ang “Makipag-ugnayan sa may-ari ng form” sa ibaba ng Google Form.</p><h2>Pagbilang ng mga Pagbisita</h2><p>Sa bawat tab, isang beses lang binibilang ang pagbisita sa portal at ang pagbukas ng bawat episode. Buwan, pangalan ng portal, code at kabuuang bilang ang itinatala. Hindi nito sinusukat kung ilang tao ang nanood o kung ilan ang nakatapos ng video.</p><p>Ang mga video ay mula sa Facebook at ang mga form ay mula sa Google. May sariling patakaran sa privacy ang bawat serbisyo.</p><a class="btn" href="#home">Bumalik sa Simula</a></section>'
  }else start();
  window.scrollTo(0,restore)
 }
